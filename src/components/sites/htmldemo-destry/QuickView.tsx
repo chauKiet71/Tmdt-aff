@@ -23,7 +23,7 @@ export function QuickView() {
             <div className="modal-product-carousel"><ProductPhoto image={product.photos[0]} alt={product.name} /></div>
           )}
           <div className="product-summery-wrap">
-            <ProductSummary product={product} />
+            <ProductSummary product={product} place="quick" />
           </div>
         </div>
       )}

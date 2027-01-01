@@ -137,7 +137,7 @@ export async function deleteTopic(id: string, moveTo: string | null): Promise<Re
   });
 }
 
-/** Takes "destry.vn" as well as a full address, and keeps only the domain. */
+/** Takes "velore.vn" as well as a full address, and keeps only the domain. */
 function cleanDomain(value: string) {
   if (!value) return "";
   try {
@@ -156,7 +156,7 @@ export async function saveSite(sent: { url: string; name: string; tagline: strin
     const url = cleanDomain(line(sent.url, 200));
     const googleCode = cleanCode(line(sent.googleCode, 300));
     const errors: FieldErrors = {};
-    if (url === null) errors.url = "Hãy nhập tên miền, ví dụ destry.vn.";
+    if (url === null) errors.url = "Hãy nhập tên miền, ví dụ velore.vn.";
     if (!line(sent.name, 60)) errors.name = "Hãy nhập tên cửa hàng.";
     if (!/^[\w-]*$/.test(googleCode)) errors.googleCode = "Mã này không đúng. Hãy dán nguyên dòng thẻ meta mà Google đưa.";
     if (Object.keys(errors).length > 0) throw new InputError(errors);

@@ -43,7 +43,7 @@ function ProductBox({ product }: { product?: Product }) {
         <Price price={product.price} oldPrice={product.oldPrice} />
         <Sold product={product} />
       </div>
-      <BuyNow product={product} />
+      <BuyNow product={product} place="article" />
     </aside>
   );
 }

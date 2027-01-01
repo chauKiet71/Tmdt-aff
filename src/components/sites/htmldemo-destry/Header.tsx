@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from "re
 import type { MenuGroup } from "@/types/destry";
 import { useCatalog, useNewsMenu } from "./CatalogProvider";
 import { contact } from "./contact";
-import { asset, homeMenu, page, pagesMenu } from "./data";
+import { asset, page } from "./data";
 import { FaIcon, PeIcon } from "./icons";
 import { MobileMenu } from "./MobileMenu";
 import { Overlay } from "./Overlay";
@@ -88,7 +88,7 @@ function MainMenu() {
   return (
     <nav className="main-menu" aria-label="Menu chính">
       <ul>
-        <SubMenu label="Trang chủ" links={homeMenu} />
+        <li><SiteLink href="/"><span>Trang chủ</span></SiteLink></li>
         <MenuItem label="Danh mục" className="has-mega-menu">
           <div className="mega-menu">
             <ul className="mega-menu-groups">
@@ -106,7 +106,6 @@ function MainMenu() {
             <SiteLink href={page("shop-grid")} className="mega-menu-all">Xem tất cả sản phẩm</SiteLink>
           </div>
         </MenuItem>
-        <SubMenu label="Trang" links={pagesMenu} />
         <SubMenu label="Tin tức" links={newsMenu} />
         <li><SiteLink href={page("contact")}><span>Liên hệ</span></SiteLink></li>
       </ul>
@@ -153,7 +152,7 @@ export function Header() {
         <div className={`header-sticky ${sticky ? "sticky" : ""}`}>
           <div className="container">
             <div className="header-logo">
-              <SiteLink href="/"><Image src={asset("logo/logo")} alt="Destry" width={105} height={28} unoptimized loading="eager" /></SiteLink>
+              <SiteLink href="/"><Image src={asset("logo/velore")} alt="Velore" width={152} height={28} unoptimized loading="eager" /></SiteLink>
             </div>
             <MainMenu />
             <div className="header-actions">

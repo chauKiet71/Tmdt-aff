@@ -500,8 +500,7 @@ html:has(.destry dialog[open]) { overflow: hidden; }
     .single-deal-product .thumb { width: 150px; }
     .product-list-title { margin-bottom: 60px; }
     .footer-top .container { grid-template-columns: repeat(12, 1fr); }
-    .single-footer-widget { grid-column: span 2; }
-    .single-footer-widget:is(:first-child, :last-child) { grid-column: span 4; }
+    .single-footer-widget { grid-column: span 4; }
   }
   @media (min-width: 992px) and (max-width: 1199px) {
     .small-banner-content .sub-title { margin-bottom: 10px; }

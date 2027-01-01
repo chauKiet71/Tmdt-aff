@@ -4,7 +4,7 @@ import { useState, type ReactNode } from "react";
 import type { MenuGroup, NavLink } from "@/types/destry";
 import { useCatalog, useNewsMenu } from "./CatalogProvider";
 import { contact } from "./contact";
-import { homeMenu, mobilePagesMenu, page } from "./data";
+import { page } from "./data";
 import { LanguageCurrency } from "./Header";
 import { FaIcon, PeIcon } from "./icons";
 import { Overlay } from "./Overlay";
@@ -37,13 +37,13 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
         <button type="button" className="offcanvas-btn-close" aria-label="Đóng menu" onClick={onClose}><PeIcon name="close" /></button>
         <nav aria-label="Menu di động">
           <ul className="mobile-menu">
-            {accordionItem({ label: "Trang chủ", links: homeMenu })}
+            <li><SiteLink href="/">Trang chủ</SiteLink></li>
             <AccordionItem label="Danh mục">
               {linkItems([{ label: "Tất cả sản phẩm", href: page("shop-grid") }])}
               {categoryMenu.map(({ label, href = page("shop-grid"), links }) => accordionItem({ label, links: [{ label: "Xem tất cả", href }, ...links] }))}
             </AccordionItem>
-            {[mobilePagesMenu, { label: "Tin tức", links: newsMenu }].map(accordionItem)}
-            <li><SiteLink href={page("about")}>Giới thiệu</SiteLink></li>
+            {accordionItem({ label: "Tin tức", links: newsMenu })}
+            <li><SiteLink href={page("wishlist")}>Yêu thích</SiteLink></li>
             <li><SiteLink href={page("contact")}>Liên hệ</SiteLink></li>
           </ul>
         </nav>

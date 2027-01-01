@@ -20,9 +20,13 @@ import { VIEWS } from "./views";
 
 const PAGE_SIZE = 25;
 const NEW = "moi";
-const SORTS: Record<string, { label: string; compare: (a: Product, b: Product) => number }> = {
+/** Clicks on "Mua ngay" by product id. Products without any are left out. */
+type Clicks = Record<number, number>;
+const SORTS: Record<string, { label: string; compare: (a: Product, b: Product, clicks: Clicks) => number }> = {
   "ban-chay": { label: "Bán chạy nhất", compare: (a, b) => b.sold - a.sold },
   "ban-it": { label: "Bán ít nhất", compare: (a, b) => a.sold - b.sold },
+  "bam-nhieu": { label: "Bấm nhiều nhất", compare: (a, b, clicks) => (clicks[b.id] ?? 0) - (clicks[a.id] ?? 0) },
+  "bam-it": { label: "Bấm ít nhất", compare: (a, b, clicks) => (clicks[a.id] ?? 0) - (clicks[b.id] ?? 0) },
   "moi": { label: "Mới thêm nhất", compare: (a, b) => b.id - a.id },
   "gia-tang": { label: "Giá tăng dần", compare: (a, b) => a.price - b.price },
   "gia-giam": { label: "Giá giảm dần", compare: (a, b) => b.price - a.price },
@@ -30,7 +34,7 @@ const SORTS: Record<string, { label: string; compare: (a: Product, b: Product) =
 
 const checkbox = "size-[18px] cursor-pointer accent-[#212121] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff4545]";
 
-export function ProductTable({ categories, products }: CatalogData) {
+export function ProductTable({ categories, products, clicks }: CatalogData & { clicks: Clicks }) {
   const address = useSearchParams();
   const [chosen, setChosen] = useState<ReadonlySet<number>>(new Set());
   const [notice, setNotice] = useState<{ text: string; bad?: boolean } | null>(null);
@@ -83,7 +87,7 @@ export function ProductTable({ categories, products }: CatalogData) {
     const text = `${slugify(product.name)} ${productCode(product).toLowerCase()}`;
     return (!listing || product.group === listing || places.get(product.group)?.category === listing) && words.every((word) => text.includes(word));
   });
-  const found = matching.filter(view.has).toSorted(SORTS[sort].compare);
+  const found = matching.filter(view.has).toSorted((a, b) => SORTS[sort].compare(a, b, clicks));
   const pages = Math.max(1, Math.ceil(found.length / PAGE_SIZE));
   const page = Math.min(pages, Math.max(1, Math.trunc(Number(address.get("trang"))) || 1));
   const visible = found.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
@@ -178,9 +182,9 @@ export function ProductTable({ categories, products }: CatalogData) {
       ) : (
         <>
           <div className={cn(panel, "relative overflow-x-auto max-lg:hidden")}>
-            <table className="w-full min-w-[960px] table-fixed text-left text-[15px]">
+            <table className="w-full min-w-[1040px] table-fixed text-left text-[15px]">
               <colgroup>
-                <col className="w-12" /><col /><col className="w-44" /><col className="w-32" /><col className="w-32" /><col className="w-28" /><col className="w-32" /><col className="w-24" />
+                <col className="w-12" /><col /><col className="w-40" /><col className="w-28" /><col className="w-28" /><col className="w-26" /><col className="w-26" /><col className="w-32" /><col className="w-24" />
               </colgroup>
               <thead className="border-b border-neutral-200 text-[13px] text-neutral-600">
                 <tr>
@@ -190,6 +194,7 @@ export function ProductTable({ categories, products }: CatalogData) {
                   {sortable("Giá bán", "gia-giam", "gia-tang")}
                   <th scope="col" className="px-3 text-right font-medium">Giá gốc</th>
                   {sortable("Đã bán", "ban-chay", "ban-it")}
+                  {sortable("Lượt bấm", "bam-nhieu", "bam-it")}
                   <th scope="col" className="px-3 font-medium">Trạng thái</th>
                   <th scope="col"><span className="sr-only">Thao tác</span></th>
                 </tr>
@@ -219,6 +224,7 @@ export function ProductTable({ categories, products }: CatalogData) {
                         </QuickText>
                       </td>
                       <td className="px-1"><QuickText id={id} field="sold" label="số đã bán" value={formatAmount(sold)} numeric>{formatAmount(sold)}</QuickText></td>
+                      <td className={cn("px-3 text-right leading-9 tabular-nums", !clicks[id] && "text-neutral-400")}>{formatAmount(clicks[id] ?? 0)}</td>
                       <td className="px-3"><QuickStatus product={item} onError={fail} /></td>
                       <td className="pr-3 text-right"><button type="button" aria-label={`Chi tiết ${name}`} onClick={() => open(id)} className="h-9 cursor-pointer rounded border border-neutral-300 bg-white px-3 text-[13px] font-medium text-neutral-800 hover:border-neutral-800 focus-visible:outline-2 focus-visible:outline-[#ff4545]">Chi tiết</button></td>
                     </tr>
@@ -236,7 +242,7 @@ export function ProductTable({ categories, products }: CatalogData) {
                   <Image src={photoSrc(item.photos[0], "small-product")} alt="" width={56} height={56} unoptimized className={cn("size-14 shrink-0 rounded border border-neutral-200 object-cover", item.hidden && "opacity-50")} />
                   <span className="min-w-0 flex-1 text-[13px] leading-5 text-neutral-500">
                     <span className="line-clamp-2 text-[15px] font-medium text-neutral-900">{item.name}</span>
-                    <span className="block truncate">{item.hidden && <strong className="font-semibold text-neutral-900">Đang ẩn · </strong>}{places.get(item.group)?.group} · đã bán {formatAmount(item.sold)}</span>
+                    <span className="block truncate">{item.hidden && <strong className="font-semibold text-neutral-900">Đang ẩn · </strong>}{places.get(item.group)?.group} · đã bán {formatAmount(item.sold)}{clicks[item.id] > 0 && <> · {formatAmount(clicks[item.id])} lượt bấm</>}</span>
                     <span className="block tabular-nums"><span className="text-sm font-semibold text-neutral-900">{toPrice(item.price)}</span>{item.oldPrice && <> <del>{toPrice(item.oldPrice)}</del>{discountOf(item) > 0 && <span className="ml-1 font-semibold text-[#c22121]">-{discountOf(item)}%</span>}</>}</span>
                   </span>
                   <ChevronRight className="size-4 shrink-0 text-neutral-400" />

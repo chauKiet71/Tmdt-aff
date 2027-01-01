@@ -14,7 +14,7 @@ export function ProductPage({ product }: { product: Product }) {
         <div className="container">
           <div className="product-details">
             <ProductGallery product={product} />
-            <ProductSummary product={product} heading="h1" />
+            <ProductSummary product={product} place="detail" heading="h1" />
           </div>
           <ProductInfoTabs product={product} />
           <RelatedProducts product={product} />

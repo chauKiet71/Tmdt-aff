@@ -50,3 +50,7 @@ docker-compose.yml
 README.md
 CHANGELOG.md
 LICENSE
+
+# Clicks and messages made while developing must not end up in the shop's own data
+data/clicks.jsonl
+data/messages.json*

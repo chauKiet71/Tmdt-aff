@@ -1,11 +1,11 @@
-/** The shop's contact details, still sample values. The header, footer, mobile menu, contact page and its map all read them from here. */
-const phone = "0123 456 789";
+/** The shop's contact details. The header, footer, mobile menu, contact page and its map all read them from here. */
+const phone = "032 714 2982";
 
 export const contact = {
-  address: "123 Main Street, Anytown, CA 12345 - Hoa Kỳ",
+  address: "42/1, Tân Thới Nhất 13, Đông Hưng Thuận, TP. Hồ Chí Minh",
   phone,
   phoneHref: `tel:${phone.replaceAll(" ", "")}`,
-  email: "info@example.com",
+  email: "hotrovelore@gmail.com",
   hours: "Thứ Hai - Chủ Nhật, 9:00 - 18:00",
 };
 

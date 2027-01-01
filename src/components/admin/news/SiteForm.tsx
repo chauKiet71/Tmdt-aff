@@ -37,8 +37,8 @@ export function SiteForm({ site, address }: { site: SiteData; address?: string }
   return (
     <form onSubmit={submit} noValidate className="grid gap-5 p-5">
       <SearchPreview site={{ name: values.name, domain: (values.url || address || "tenmien.vn").replace(/^https?:\/\//, "") }} path={[]} title={[values.name, values.tagline].filter(Boolean).join(" - ")} description={values.description} />
-      <Field label="Địa chỉ trang web" error={errors.url} hint={address && !values.url ? `Đang dùng ${address} của máy chủ.` : "Tên miền thật của cửa hàng, ví dụ destry.vn. Google cần địa chỉ này trong sitemap."}>
-        {(props) => <input {...props} {...field("url")} inputMode="url" placeholder="destry.vn" />}
+      <Field label="Địa chỉ trang web" error={errors.url} hint={address && !values.url ? `Đang dùng ${address} của máy chủ.` : "Tên miền thật của cửa hàng, ví dụ velore.vn. Google cần địa chỉ này trong sitemap."}>
+        {(props) => <input {...props} {...field("url")} inputMode="url" placeholder="velore.vn" />}
       </Field>
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label="Tên cửa hàng" error={errors.name}>{(props) => <input {...props} {...field("name")} maxLength={60} />}</Field>

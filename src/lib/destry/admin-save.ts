@@ -16,12 +16,12 @@ export class InputError extends ChangeError {
 
 type Update<Data> = <T>(change: (data: Data) => T | Promise<T>) => Promise<T>;
 
-/** Checks the session, saves the change and refreshes every page of the shop, which all show its menus. */
-export const saverOf = <Data>(update: Update<Data>) => async <T extends object>(change: (data: Data) => T | Promise<T>): Promise<Result<T>> => {
+/** Checks the session, saves the change and refreshes every page below `path`: by default the whole shop, which shows its menus everywhere. */
+export const saverOf = <Data>(update: Update<Data>, path = "/") => async <T extends object>(change: (data: Data) => T | Promise<T>): Promise<Result<T>> => {
   if (!(await isAdmin())) return { ok: false, message: "Phiên đăng nhập đã hết. Hãy đăng nhập lại ở một thẻ khác rồi lưu lại ở đây." };
   try {
     const result = await update(change);
-    revalidatePath("/", "layout");
+    revalidatePath(path, "layout");
     return { ok: true, ...result };
   } catch (error) {
     if (error instanceof InputError) return { ok: false, message: error.message, errors: error.errors };

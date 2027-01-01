@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import type { Product } from "@/types/destry";
+import type { BuyPlace, Product } from "@/types/destry";
 import { categoryHref, discountOf, photoSrc, productHref } from "./catalog";
 import { useCatalog } from "./CatalogProvider";
 import { FaIcon, PeIcon } from "./icons";
@@ -59,9 +59,19 @@ export function ProductThumb({ product, size }: { product: Product; size: "mediu
   );
 }
 
-export function BuyNow({ product }: { product: Product }) {
+interface BuyNowProps {
+  product: Product;
+  place?: BuyPlace;
+  className?: string;
+}
+
+/** Leads to the shop that sells the product, and reports the click for the admin's "Lượt bấm mua". */
+export function BuyNow({ product, place = "list", className = "btn btn-sm btn-outline-dark btn-hover-primary" }: BuyNowProps) {
+  // Sent in the background: the link opens at once, also when the report fails.
+  const report = () => navigator.sendBeacon?.(`/admin/buy-now?sp=${product.id}&o=${place}`);
   return (
-    <a className="btn btn-sm btn-outline-dark btn-hover-primary" href={product.buyUrl} target="_blank" rel="noopener noreferrer">
+    // The middle button opens the link too, but is not a click.
+    <a className={className} href={product.buyUrl} target="_blank" rel="noopener noreferrer" onClick={report} onAuxClick={(event) => event.button === 1 && report()}>
       Mua ngay
     </a>
   );

@@ -41,6 +41,30 @@ export interface CatalogData {
   products: Product[];
 }
 
+/** Where on the site a "Mua ngay" button is. */
+export type BuyPlace = "list" | "detail" | "quick" | "wishlist" | "article";
+
+/** A visitor's click on "Mua ngay". Whether they bought anything is only known to the shop it leads to. */
+export interface BuyClick {
+  /** Milliseconds since 1970. */
+  time: number;
+  /** Id of the product. */
+  product: number;
+  place: BuyPlace;
+}
+
+/** Sent with the contact form. */
+export interface Message {
+  id: number;
+  /** Milliseconds since 1970. */
+  time: number;
+  name: string;
+  email: string;
+  subject: string;
+  text: string;
+  read?: boolean;
+}
+
 export interface DealProduct extends Product {
   /** ISO date the countdown runs to. */
   endsAt: string;
@@ -122,7 +146,7 @@ export interface NewsData {
 
 /** What search engines need to know about the whole site; see data/site.json. */
 export interface SiteData {
-  /** Without a slash at the end, such as https://destry.vn. */
+  /** Without a slash at the end, such as https://velore.vn. */
   url?: string;
   name: string;
   /** Follows the name in the home page's title. */

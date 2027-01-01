@@ -1,14 +1,14 @@
 "use client";
 
-import type { Product } from "@/types/destry";
+import type { BuyPlace, Product } from "@/types/destry";
 import { productCode } from "./catalog";
 import { useCatalog } from "./CatalogProvider";
 import { FaIcon } from "./icons";
 import { toPrice } from "./money";
-import { Sold, WishlistButton } from "./ProductParts";
+import { BuyNow, Sold, WishlistButton } from "./ProductParts";
 
 /** Name, price and buttons, shared by the product page and the quick view. */
-export function ProductSummary({ product, heading: Heading = "h2" }: { product: Product; heading?: "h1" | "h2" }) {
+export function ProductSummary({ product, place, heading: Heading = "h2" }: { product: Product; place: BuyPlace; heading?: "h1" | "h2" }) {
   const { summaryOf } = useCatalog();
   return (
     <div className="product-summery">
@@ -20,7 +20,7 @@ export function ProductSummary({ product, heading: Heading = "h2" }: { product: 
       <div className="sku">Mã SP: {productCode(product)}</div>
       <p className="desc-content">{summaryOf(product)}</p>
       <div className="cart-wishlist-btn">
-        <a className="btn btn-outline-dark btn-hover-primary" href={product.buyUrl} target="_blank" rel="noopener noreferrer">Mua ngay</a>
+        <BuyNow product={product} place={place} className="btn btn-outline-dark btn-hover-primary" />
         <WishlistButton product={product} />
       </div>
       <ul className="product-delivery-policy">

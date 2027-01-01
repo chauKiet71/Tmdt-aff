@@ -2,7 +2,7 @@ import "server-only";
 import type { SiteData } from "@/types/destry";
 import { jsonStore } from "./json-store";
 
-const store = jsonStore<SiteData>("site.json", { empty: () => ({ name: "Destry", description: "" }) });
+const store = jsonStore<SiteData>("site.json", { empty: () => ({ name: "Velore", description: "" }) });
 
 export const readSite = store.read;
 export const updateSite = store.update;
