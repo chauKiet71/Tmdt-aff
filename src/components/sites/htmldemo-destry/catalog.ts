@@ -23,6 +23,14 @@ export function photoSrc(name: string, size: PhotoSize) {
   return asset(`products/${size === "medium-size" && name.includes("-") ? "large-size" : size}/${name}`);
 }
 
+/**
+ * The wide photo for links shared on Facebook, Zalo and others. They keep a photo for as long as its address stays
+ * the same, so the address changes along with what the photo shows.
+ */
+export const SHARE_PHOTO = { width: 1200, height: 630 } as const;
+export const sharePhotoSrc = ({ slug, price, oldPrice, photos }: Product) =>
+  `/share-photos/${slug}.jpg?v=${price}-${oldPrice ?? 0}-${photos[0]}`;
+
 /** A category or one of its groups, with the products it holds. */
 export interface Listing extends Group {
   products: Product[];

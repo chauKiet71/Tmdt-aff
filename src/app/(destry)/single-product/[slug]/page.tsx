@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { photoSrc, productHref } from "@/components/sites/htmldemo-destry/catalog";
+import { discountOf, photoSrc, productHref, SHARE_PHOTO, sharePhotoSrc } from "@/components/sites/htmldemo-destry/catalog";
 import { JsonLd } from "@/components/sites/htmldemo-destry/JsonLd";
 import { toPrice } from "@/components/sites/htmldemo-destry/money";
 import { ProductPage } from "@/components/sites/htmldemo-destry/ProductPage";
@@ -25,7 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const product = findProduct(slug);
   if (!product) return {};
   const description = describe(product, summaryOf(product));
-  return pageMeta({ title: product.name, description, path: productHref(product), image: { url: photoSrc(product.photos[0], "large-size"), width: 800, height: 800, alt: product.name } });
+  const photo = discountOf(product) > 0 ? { url: sharePhotoSrc(product), ...SHARE_PHOTO } : { url: photoSrc(product.photos[0], "large-size"), width: 800, height: 800 };
+  return pageMeta({ title: product.name, description, path: productHref(product), image: { ...photo, alt: product.name } });
 }
 
 export default async function ProductRoute({ params }: Props) {

@@ -1,7 +1,8 @@
 import "server-only";
 import { randomBytes } from "node:crypto";
 import { access, mkdir, readdir, readFile, rm, stat } from "node:fs/promises";
-import { isUpload, PHOTO_SIZES, type PhotoSize } from "@/components/sites/htmldemo-destry/catalog";
+import path from "node:path";
+import { isUpload, PHOTO_SIZES, photoSrc, type PhotoSize } from "@/components/sites/htmldemo-destry/catalog";
 import { dataPath } from "./data-dir";
 
 const SIZES = Object.keys(PHOTO_SIZES) as PhotoSize[];
@@ -43,6 +44,12 @@ export const photoExists = (name: string) =>
 /** Only names that savePhoto() makes, so the address cannot reach other files. */
 export const readPhoto = (size: string, name: string): Promise<Buffer | null> =>
   isSize(size) && isUpload(name) ? readFile(photoPath(size, name)).catch(() => null) : Promise.resolve(null);
+
+/** The large photo of a product, uploaded or one of those that came with the shop. */
+export const readProductPhoto = (name: string): Promise<Buffer | null> =>
+  isUpload(name)
+    ? readPhoto("large-size", name)
+    : readFile(path.join(/* turbopackIgnore: true */ process.cwd(), "public", photoSrc(name, "large-size"))).catch(() => null);
 
 /** Deletes uploads that no product has, a day after they were uploaded. A failure only leaves the files there. */
 export async function removeUnusedPhotos(used: Set<string>) {
