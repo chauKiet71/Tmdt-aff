@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import type { BuyPlace, Product } from "@/types/destry";
-import { categoryHref, discountOf, photoSrc, productHref } from "./catalog";
+import { categoryHref, photoSrc, productHref } from "./catalog";
 import { useCatalog } from "./CatalogProvider";
 import { FaIcon, PeIcon } from "./icons";
 import { toPrice } from "./money";
+import { SaleSticker } from "./SaleSticker";
 import { useStore } from "./store";
 import { SiteLink } from "./SiteLink";
 
@@ -35,17 +36,6 @@ export function Price({ price, oldPrice }: { price: number; oldPrice?: number })
     <span className="price">
       <span className="new">{toPrice(price)}</span>
       {oldPrice && <del className="old">{toPrice(oldPrice)}</del>}
-    </span>
-  );
-}
-
-/** Discount in the photo's top left corner, only on products with an old price. */
-export function SaleBadge({ product }: { product: Product }) {
-  const discount = discountOf(product);
-  if (discount === 0) return null;
-  return (
-    <span className="badges">
-      <span className="sale">Sale {discount}%</span>
     </span>
   );
 }
@@ -106,7 +96,7 @@ export function ProductCard({ product, detailed }: ProductCardProps) {
     <>
       <div className="thumb">
         <ProductThumb product={product} size="medium-size" />
-        <SaleBadge product={product} />
+        <SaleSticker product={product} />
         <div className="actions">
           <button type="button" className={`action wishlist ${wished ? "active" : ""}`} aria-label="Yêu thích" aria-pressed={wished} onClick={toggleWished}>
             <PeIcon name="like" />

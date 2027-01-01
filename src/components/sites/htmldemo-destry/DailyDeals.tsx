@@ -7,7 +7,8 @@ import { categoryHref, photoSrc, productHref } from "./catalog";
 import { useCatalog } from "./CatalogProvider";
 import type { HomePicks } from "./home-picks";
 import { LoopCarousel } from "./LoopCarousel";
-import { BuyNow, Price, SaleBadge, Sold } from "./ProductParts";
+import { BuyNow, Price, Sold } from "./ProductParts";
+import { SaleSticker } from "./SaleSticker";
 import { reveal } from "./reveal-props";
 import { panelForTab, TabNav } from "./TabNav";
 import { SiteLink } from "./SiteLink";
@@ -49,7 +50,7 @@ function DealCard({ deal }: { deal: DealProduct }) {
         <SiteLink href={href} className="image">
           <Image src={photoSrc(deal.photos[0], "medium-size")} alt={deal.name} width={270} height={270} unoptimized />
         </SiteLink>
-        <SaleBadge product={deal} />
+        <SaleSticker product={deal} />
       </div>
       <div className="content">
         <p className="inner-desc">Nhanh tay! Chỉ còn:</p>

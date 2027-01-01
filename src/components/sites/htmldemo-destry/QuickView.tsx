@@ -3,6 +3,7 @@
 import { LoopCarousel } from "./LoopCarousel";
 import { Overlay } from "./Overlay";
 import { ProductPhoto } from "./ProductPhoto";
+import { SaleSticker } from "./SaleSticker";
 import { ProductSummary } from "./ProductSummary";
 import { useStore } from "./store";
 
@@ -16,11 +17,11 @@ export function QuickView() {
           {product.photos.length > 1 ? (
             <LoopCarousel
               className="modal-product-carousel"
-              slides={product.photos.map((image, i) => ({ content: <ProductPhoto image={image} alt={`${product.name}, ảnh ${i + 1}`} /> }))}
+              slides={product.photos.map((image, i) => ({ content: <><ProductPhoto image={image} alt={`${product.name}, ảnh ${i + 1}`} />{i === 0 && <SaleSticker product={product} />}</> }))}
               navClass={{ prev: "modal-prev", next: "modal-next" }}
             />
           ) : (
-            <div className="modal-product-carousel"><ProductPhoto image={product.photos[0]} alt={product.name} /></div>
+            <div className="modal-product-carousel"><div className="only-photo"><ProductPhoto image={product.photos[0]} alt={product.name} /><SaleSticker product={product} /></div></div>
           )}
           <div className="product-summery-wrap">
             <ProductSummary product={product} place="quick" />

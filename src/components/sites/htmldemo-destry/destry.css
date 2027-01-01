@@ -305,8 +305,33 @@ html:has(.destry dialog[open]) { overflow: hidden; }
   .product { overflow: hidden; padding-inline: 15px; border-left: 1px solid var(--line); }
   .swiper-slide-active > .product { border-left: 0; }
   .product .thumb img { width: 100%; }
-  .badges { position: absolute; z-index: 8; top: 18px; left: 18px; }
-  .badges span { display: block; padding-inline: 7px; background: #ff2f2f; color: #fff; font-size: 14px; font-weight: 600; line-height: 24px; }
+  /* As high as its photo, not as the text beside it: the sticker lies on its bottom. */
+  .single-deal-product .thumb { align-self: flex-start; }
+  /* Sized by the photo it lies on (cqw), which is anything from 150 to 400 pixels wide. */
+  .sale-sticker { position: absolute; z-index: 8; inset: auto 0 0; aspect-ratio: 100 / 55; container-type: inline-size; pointer-events: none; font-family: var(--montserrat); font-style: italic; font-weight: 800; white-space: nowrap; }
+  .sale-burst { position: absolute; bottom: 16cqw; left: 1cqw; width: 64cqw; overflow: visible; filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.3)); }
+  .sale-burst .burst { fill: #e50914; stroke: #fff; stroke-width: 5; stroke-linejoin: round; }
+  .burst-text { fill: #fff; stroke: #a50008; stroke-width: 5; stroke-linejoin: round; paint-order: stroke; text-anchor: middle; font-weight: 900; }
+  .burst-text .percent { fill: #ffe81a; }
+  .sparks { stroke: #ffc400; stroke-width: 8; stroke-linecap: round; }
+  .sale-burst .arrow { fill: #e50914; stroke: #fff; stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
+  .sale-old { position: absolute; bottom: 19cqw; left: 5cqw; padding: 0.15em 0.6em; border-radius: 0.6em; background: #fff8ee; box-shadow: 0 1px 3px rgb(0 0 0 / 0.25); color: #444; font-size: 5.6cqw; line-height: 1.3; text-decoration: line-through #e50914 0.12em; }
+  .sale-bar { position: absolute; inset: auto 2cqw 2cqw; display: flex; align-items: center; justify-content: space-between; gap: 1.5cqw; height: 17cqw; padding: 0 1.5cqw 0 3cqw; border: 0.8cqw solid #fff; border-radius: 4.5cqw; background: linear-gradient(#f5121d, #c90009); box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); color: #fff; }
+  .sale-bar strong { font-size: 11cqw; font-weight: 900; line-height: 1; letter-spacing: -0.03em; }
+  .sale-bar span { padding: 1.2cqw 2cqw; border-radius: 3cqw; background: #ffe11a; color: #c90009; font-size: 4.3cqw; line-height: 1.2; text-align: center; }
+  .sale-bar b { display: block; font-size: 5cqw; font-weight: 900; }
+  .sale-bar.long strong { font-size: 9cqw; }
+  .sale-bar.long :is(span, b) { font-size: 4cqw; }
+  /* Large photos: a corner is enough. */
+  :is(.single-product-img, .modal-product-carousel) .sale-sticker { right: auto; width: min(100%, 340px); }
+  .modal-product-carousel .only-photo { position: relative; }
+  /* Too small to read the savings on. */
+  @container (max-width: 200px) {
+    .sale-bar { justify-content: center; }
+    .sale-bar span { display: none; }
+    .sale-bar strong { font-size: 13cqw; }
+    .sale-bar.long strong { font-size: 12cqw; }
+  }
   .actions { position: absolute; z-index: 9; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 10px; }
   .action { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #ced4da; color: var(--heading); opacity: 0; transform: translateY(20px); }
   .action i { font-size: 20px; font-weight: 700; }

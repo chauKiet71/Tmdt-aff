@@ -10,6 +10,7 @@ import { photoSrc } from "./catalog";
 import { PeIcon } from "./icons";
 import { Overlay } from "./Overlay";
 import { ProductPhoto } from "./ProductPhoto";
+import { SaleSticker } from "./SaleSticker";
 import "swiper/css";
 
 const THUMB_BREAKPOINTS = {
@@ -43,6 +44,7 @@ export function ProductGallery({ product }: { product: Product }) {
             <button type="button" aria-label={`Phóng to ảnh ${i + 1}`} onClick={() => { setZoomed(i); setOpen(true); }}>
               <ProductPhoto image={image} alt={`${product.name}, ảnh ${i + 1}`} />
             </button>
+            {i === 0 && <SaleSticker product={product} />}
           </SwiperSlide>
         ))}
       </Swiper>
