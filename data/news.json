@@ -1,0 +1,1843 @@
+{
+  "nextId": 10,
+  "topics": [
+    {
+      "id": "lam-dep",
+      "label": "Làm đẹp",
+      "description": "Mẹo chọn và dùng mi giả, mỹ phẩm, đồ chăm sóc tóc và da mỗi ngày."
+    },
+    {
+      "id": "thoi-trang",
+      "label": "Thời trang",
+      "description": "Cách phối đồ, chọn size và giữ quần áo bền hơn."
+    },
+    {
+      "id": "phu-kien",
+      "label": "Phụ kiện & túi",
+      "description": "Chọn túi, kẹp tóc và phụ kiện hợp với nhu cầu của bạn."
+    },
+    {
+      "id": "me-be",
+      "label": "Mẹ & bé",
+      "description": "Kinh nghiệm chọn đồ dùng cho bé: nên mua gì trước, mua bao nhiêu là đủ."
+    },
+    {
+      "id": "mua-sam",
+      "label": "Mẹo mua sắm",
+      "description": "Những điều nên xem trước khi đặt hàng online để không mua nhầm."
+    }
+  ],
+  "articles": [
+    {
+      "id": 9,
+      "slug": "mi-cum-hay-mi-san-keo-nguoi-moi-nen-chon-loai-nao",
+      "title": "Mi cụm hay mi sẵn keo: người mới nên chọn loại nào?",
+      "topic": "lam-dep",
+      "published": true,
+      "publishedAt": "2026-12-30T01:00:00.000Z",
+      "updatedAt": "2026-12-30T01:00:00.000Z",
+      "cover": {
+        "name": "mi-gia-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Hai khay mi cụm FANEYES trên nền hồng"
+      },
+      "excerpt": "Hai loại khác nhau ở cách dán, độ bền và thời gian làm quen. Đây là cách chọn cho lần đầu.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Mi giả bây giờ không còn là dải mi dài phải canh từng milimet. Mi cụm và mi sẵn keo đều chia thành từng chùm nhỏ, dễ dán và nhìn tự nhiên hơn. Khác biệt nằm ở phần keo, và chính phần keo quyết định loại nào hợp với bạn."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Mới tập dán thì bắt đầu với mi sẵn keo. Cần giữ lâu trong ngày thì chuyển sang mi cụm dùng keo rời."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Mi sẵn keo: nhanh, ít dụng cụ"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chân mi đã có sẵn lớp keo, bạn chỉ cần gỡ khỏi khay và ấn vào chân mi thật. Không phải chờ keo khô, dán lệch thì gỡ ra dán lại được."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Đổi lại, lớp keo yếu dần sau mỗi lần gỡ và dễ bong khi mí mắt nhiều dầu. Loại này hợp với buổi đi học, đi làm hoặc một buổi chụp hình."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "mi-gia-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Các cụm mi giả xếp theo độ dài"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "mi-gia-3",
+              "width": 631,
+              "height": 421,
+              "alt": "Khay mi cụm loại cần dùng keo rời"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Mi cụm dùng keo rời: bền hơn, cần luyện tay"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Bạn chấm keo vào chân mi rồi mới đặt từng cụm. Lần đầu có thể mất mười lăm đến hai mươi phút, quen tay thì nhanh hơn nhiều. Bù lại mi bám chắc và bạn tự chọn được độ dày ở từng vị trí."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Dán thế nào để mi nhìn tự nhiên"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Lau sạch dầu trên mí mắt trước khi dán."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Dùng cụm ngắn ở khóe trong, cụm dài hơn ở đuôi mắt."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Đặt cụm mi sát chân mi thật, không dán lên da mí."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Giữ nhẹ bằng nhíp khoảng vài giây cho keo bám."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Giữ an toàn cho mắt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Hãy thử keo trên một vùng da nhỏ, chẳng hạn mặt trong cổ tay, và chờ một ngày trước khi dùng cho mắt. Tháo mi trước khi ngủ, dùng nước tẩy trang làm mềm keo rồi mới gỡ. Nếu mắt đỏ, ngứa hoặc sưng, hãy ngưng dùng và đi khám."
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        1,
+        4,
+        7,
+        20
+      ],
+      "keyword": "mi sẵn keo",
+      "relatedKeywords": []
+    },
+    {
+      "id": 8,
+      "slug": "bon-cach-quang-khan-vua-am-vua-gon-cho-ngay-lanh",
+      "title": "Bốn cách quàng khăn vừa ấm vừa gọn cho ngày lạnh",
+      "topic": "thoi-trang",
+      "published": true,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "updatedAt": "2026-12-28T01:00:00.000Z",
+      "cover": {
+        "name": "khan-choang-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Khăn choàng kẻ ô màu be quàng kín cổ"
+      },
+      "excerpt": "Một chiếc khăn dài, bốn kiểu quàng: từ kiểu nhanh lúc đi làm đến kiểu phủ vai cho hôm gió lớn.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Khăn choàng là món dễ dùng nhất trong tủ đồ mùa lạnh: không có cỡ, không kén dáng và đổi được cả bộ đồ. Chỉ cần một chiếc dài khoảng 1,8 đến 2 mét là bạn làm được cả bốn kiểu dưới đây."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Muốn ấm thì quàng kín cổ. Muốn dáng cao hơn thì để hai đầu khăn thả dọc thân người."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Quàng một vòng"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Đặt khăn sau gáy, một đầu dài hơn. Quấn đầu dài một vòng quanh cổ rồi thả ra trước. Kiểu này xong trong vài giây và hợp với hầu hết áo khoác."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "khan-choang-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Khăn choàng bản rộng màu be khoác trên vai như áo choàng"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "khan-choang-3",
+              "width": 800,
+              "height": 533,
+              "alt": "Khăn choàng màu xám quàng một vòng ngoài áo khoác đen"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Gập đôi rồi luồn"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Gập đôi khăn theo chiều dài, vòng qua cổ, luồn hai đầu khăn qua vòng gập ở phía trước rồi kéo vừa tay. Khăn ôm cổ, không tuột khi đi xe máy. Nhớ nhét gọn hai đầu khăn vào trong áo khoác để không vướng vào bánh xe."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Phủ vai như áo choàng"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Mở rộng khăn, khoác lên vai và để hai bên rủ xuống. Thêm một chiếc thắt lưng ở eo nếu muốn dáng gọn hơn. Hợp với khăn bản rộng và những hôm ngồi phòng máy lạnh."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Thả hai bên"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chỉ vắt khăn qua cổ và để hai đầu thả thẳng. Ít ấm nhất nhưng tạo hai đường dọc giúp người trông cao hơn, hợp với áo len trơn màu."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Giữ khăn bền"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Xem nhãn trước khi giặt. Khăn có len hoặc cashmere thường cần giặt tay bằng nước mát."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Ép nước bằng khăn bông, không vắt xoắn."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Phơi nằm trên mặt phẳng để khăn không bị giãn."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        39,
+        45,
+        51,
+        33
+      ],
+      "keyword": "cách quàng khăn",
+      "relatedKeywords": []
+    },
+    {
+      "id": 7,
+      "slug": "mac-ao-giu-nhiet-nhieu-lop-ma-khong-bi-com",
+      "title": "Mặc áo giữ nhiệt nhiều lớp mà không bị cộm",
+      "topic": "thoi-trang",
+      "published": true,
+      "publishedAt": "2026-12-26T01:00:00.000Z",
+      "updatedAt": "2026-12-26T01:00:00.000Z",
+      "cover": {
+        "name": "ao-giu-nhiet-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Người mẫu mặc áo giữ nhiệt cổ tròn màu tím mận"
+      },
+      "excerpt": "Ba lớp mỏng thường ấm hơn một lớp dày. Quan trọng là chọn đúng lớp trong cùng.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Mặc nhiều lớp hiệu quả vì không khí giữa các lớp vải giữ lại hơi ấm của cơ thể. Nhưng nếu lớp trong quá rộng hoặc quá dày, cả bộ đồ sẽ cộm lên ở tay và eo."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Lớp trong ôm vừa người, lớp giữa giữ ấm, lớp ngoài chắn gió."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Lớp trong: mỏng và ôm"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chọn áo thun giữ nhiệt co giãn, ôm sát nhưng không bó. Khi giơ tay lên, gấu áo không nên tuột khỏi cạp quần. Cổ tròn dễ phối với áo có cổ, cổ lọ thay được khăn vào ngày không quá lạnh."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "ao-giu-nhiet-2",
+              "width": 601,
+              "height": 401,
+              "alt": "Áo len cài nút màu vàng mặc ngoài áo thun trắng"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "ao-giu-nhiet-3",
+              "width": 800,
+              "height": 533,
+              "alt": "Áo giữ nhiệt cổ lọ màu xám đậm phối dây chuyền vàng"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Lớp giữa: len hoặc nỉ"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Một chiếc áo len cài nút là lựa chọn linh hoạt vì cởi ra được khi vào phòng ấm. Nếu lớp trong là cổ lọ, hãy chọn áo len cổ tròn hoặc cổ chữ V để phần cổ không bị dày."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Lớp ngoài: chắn gió"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Khi đi xe máy, gió mới là thứ làm bạn lạnh nhanh nhất. Áo khoác dày vừa phải nhưng kín gió sẽ hữu ích hơn một chiếc áo len rất dày."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Phối màu cho dễ"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Lớp trong dùng màu trung tính: trắng, đen, xám, nâu."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Để áo len là món có màu nổi nhất."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Quần và áo khoác cùng tông giúp tổng thể gọn hơn."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        14,
+        32,
+        41,
+        44
+      ],
+      "keyword": "áo giữ nhiệt",
+      "relatedKeywords": []
+    },
+    {
+      "id": 6,
+      "slug": "chon-kep-toc-theo-do-day-cua-toc",
+      "title": "Chọn kẹp tóc theo độ dày của tóc",
+      "topic": "phu-kien",
+      "published": true,
+      "publishedAt": "2026-12-23T01:00:00.000Z",
+      "updatedAt": "2026-12-23T01:00:00.000Z",
+      "cover": {
+        "name": "kep-toc-1",
+        "width": 648,
+        "height": 432,
+        "alt": "Kẹp càng cua màu nâu và đen giữ tóc búi sau gáy"
+      },
+      "excerpt": "Tóc mảnh dễ tuột, tóc dày khó kẹp. Mỗi loại tóc hợp với một kiểu kẹp khác nhau.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Kẹp tóc bị tuột thường không phải do kẹp kém mà do chọn sai cỡ. Trước khi mua, hãy gom hết tóc lại trong tay để xem lượng tóc của bạn nhiều hay ít."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Kẹp vừa là kẹp đóng được hết mà không phải ép, và không trượt khi bạn lắc đầu nhẹ."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Tóc mảnh, ít"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chọn kẹp càng cua cỡ nhỏ hoặc vừa, răng khít. Bề mặt nhám bám tóc tốt hơn bề mặt bóng. Muốn chân tóc phồng hơn, dùng kẹp tạo phồng ở đỉnh đầu trong lúc trang điểm rồi tháo ra trước khi đi."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "kep-toc-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Kẹp càng cua dáng lượn sóng màu nâu và đen"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "kep-toc-3",
+              "width": 800,
+              "height": 533,
+              "alt": "Đôi kẹp mái đính đá đựng trong hộp"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Tóc dày, dài"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Cần kẹp càng cua cỡ lớn, lòng kẹp sâu. Xoắn tóc lên cao trước rồi mới kẹp, như vậy sức nặng chia đều và da đầu đỡ mỏi."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Tóc mái và tóc con"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Kẹp BB và kẹp mái cỡ nhỏ giữ tốt phần tóc lòa xòa trước trán. Kẹp đính đá hợp với buổi tiệc, còn ngày thường một chiếc kẹp trơn là đủ."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Vài mẹo nhỏ"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Đừng kẹp lúc tóc còn ướt, tóc ướt dễ gãy hơn."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Đổi vị trí kẹp mỗi ngày để tóc không bị hằn và kéo ở một chỗ."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Lau sạch kẹp sau khi dùng keo xịt tóc để răng kẹp không bị trơn."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        3,
+        37,
+        28,
+        64
+      ],
+      "keyword": "kẹp tóc",
+      "relatedKeywords": []
+    },
+    {
+      "id": 5,
+      "slug": "do-ba-so-nay-truoc-khi-mua-quan-jeans-online",
+      "title": "Đo ba số này trước khi mua quần jeans online",
+      "topic": "mua-sam",
+      "published": true,
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "cover": {
+        "name": "quan-jeans-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Quần jeans ống rộng màu xám mặc với áo trễ vai"
+      },
+      "excerpt": "Size M của mỗi shop một khác. Ba số đo và một chiếc quần đang mặc vừa sẽ giúp bạn chọn đúng.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Cùng ghi size M nhưng quần của hai shop có thể chênh nhau vài phân ở eo. Thay vì đoán theo cân nặng, hãy dành năm phút đo và so với bảng kích cỡ của đúng sản phẩm bạn định mua."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Đừng hỏi mình mặc size gì. Hãy hỏi chiếc quần này rộng bao nhiêu phân."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Ba số đo cần có"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Vòng eo: đo ở vị trí cạp quần sẽ nằm. Quần cạp cao thì đo ở chỗ nhỏ nhất của eo."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Vòng mông: đo ở chỗ nở nhất, thước nằm ngang, không siết."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Chiều dài: đo từ cạp đến điểm bạn muốn gấu quần dừng lại."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "quan-jeans-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Ba chiếc quần jeans ống rộng màu xám, xanh nhạt và xanh đậm"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "quan-jeans-3",
+              "width": 800,
+              "height": 533,
+              "alt": "Quần jeans xanh ống rộng nhìn từ phía sau"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Mẹo dùng chiếc quần đang vừa"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Trải phẳng chiếc quần bạn mặc thoải mái nhất, đo ngang cạp, ngang mông và chiều dài ống. So ba số này với bảng size thường chính xác hơn đo trực tiếp trên người."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Ống xuông, ống rộng và vải co giãn"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Với quần ống xuông và ống rộng, hãy ưu tiên số đo mông, phần eo có thể siết bằng thắt lưng. Ống rộng nên dài gần chạm mu bàn chân thì dáng mới cao."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Vải có co giãn cho phép chọn sát số đo. Vải cotton dày không co giãn thì nên chừa thêm một đến hai phân."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Trước khi bấm mua"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Đọc phần đánh giá có ghi chiều cao, cân nặng của người mua, và xem kỹ quy định đổi size của người bán. Khi nhận hàng, mặc thử trước khi cắt mác."
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        30,
+        40,
+        50,
+        47
+      ],
+      "keyword": "mua quần jeans online",
+      "relatedKeywords": []
+    },
+    {
+      "id": 4,
+      "slug": "tui-tote-tui-deo-cheo-hay-tui-da-mem-chon-theo-thu-ban-mang",
+      "title": "Túi tote, túi đeo chéo hay túi da mềm: chọn theo thứ bạn mang",
+      "topic": "phu-kien",
+      "published": true,
+      "publishedAt": "2026-12-17T01:00:00.000Z",
+      "updatedAt": "2026-12-17T01:00:00.000Z",
+      "cover": {
+        "name": "tui-xach-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Túi da mềm màu đen cỡ lớn"
+      },
+      "excerpt": "Lấy hết đồ trong túi ra bàn trước đã. Danh sách đó sẽ cho biết bạn cần loại túi nào.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Nhiều chiếc túi đẹp nằm trong tủ chỉ vì không vừa thứ cần mang. Cách chọn đơn giản nhất là bày hết đồ bạn mang mỗi ngày ra bàn, rồi chọn chiếc túi nhỏ nhất chứa vừa chúng."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Chiếc túi dùng nhiều nhất thường không phải chiếc đẹp nhất, mà là chiếc vừa đồ nhất."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Túi tote: đi học, đi làm"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Miệng rộng, dễ bỏ sổ, laptop mỏng và hộp cơm. Vải canvas nhẹ và dễ giặt, còn vải chống thấm hợp với mùa mưa. Nếu mang laptop, hãy dùng thêm túi chống sốc vì tote thường không có lớp đệm."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "tui-xach-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Túi tote vải canvas in hình cô gái ôm hoa hướng dương"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "tui-xach-3",
+              "width": 713,
+              "height": 475,
+              "alt": "Túi da đen có ngăn khóa kéo và móc khóa gấu"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Túi đeo chéo: đi chơi, đi chợ"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Rảnh tay và đồ luôn ở trước mặt. Nên chọn loại có khóa kéo khi đi chỗ đông người. Kiểm tra độ dài dây tối đa, đặc biệt nếu bạn mặc áo khoác dày."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Túi da mềm cỡ lớn: một túi cho cả ngày"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Dáng rũ, đựng được nhiều và hợp với đồ đơn giản. Đồ nhỏ dễ chìm xuống đáy, nên thêm một túi nhỏ bên trong để gom chìa khóa, son và tai nghe."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Kiểm tra nhanh khi nhận túi"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Kéo thử khóa vài lần, khóa phải chạy êm."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Xem đường may ở chỗ nối quai, nơi chịu lực nhiều nhất."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Bỏ thử đồ hằng ngày vào túi trước khi cắt mác."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        89,
+        69,
+        95,
+        72
+      ],
+      "keyword": "túi tote",
+      "relatedKeywords": []
+    },
+    {
+      "id": 3,
+      "slug": "sap-tui-my-pham-di-du-lich-trong-muoi-phut",
+      "title": "Sắp túi mỹ phẩm đi du lịch trong mười phút",
+      "topic": "lam-dep",
+      "published": true,
+      "publishedAt": "2026-12-13T01:00:00.000Z",
+      "updatedAt": "2026-12-13T01:00:00.000Z",
+      "cover": {
+        "name": "tui-my-pham-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Túi mỹ phẩm da màu nâu mở miệng rộng"
+      },
+      "excerpt": "Mang đủ dùng, không đổ, không quên. Chia đồ thành ba nhóm là túi tự gọn.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Túi mỹ phẩm nặng thường vì mang cả chai lớn và những món phòng khi cần. Hãy bắt đầu từ số ngày đi, rồi chỉ lấy lượng đủ cho từng ấy ngày."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Món nào ở nhà cả tuần không dùng đến thì chuyến đi này cũng không cần."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Chia đồ thành ba nhóm"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Dùng mỗi ngày: sữa rửa mặt, kem dưỡng, kem chống nắng."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Trang điểm: một món nền, một bút kẻ mắt, một thỏi son."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Dụng cụ: cọ, nhíp, kẹp tóc, bông tẩy trang."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "tui-my-pham-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Hộp đựng mỹ phẩm hai tầng có ngăn cắm cọ"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "tui-my-pham-3",
+              "width": 512,
+              "height": 341,
+              "alt": "Túi mỹ phẩm màu kem có ngăn chia bên trong"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Chống đổ trong vali"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chiết sang lọ nhỏ và chỉ đổ khoảng tám phần, vì trên máy bay không khí trong lọ nở ra và đẩy chất lỏng ra ngoài. Lót một miếng màng bọc dưới nắp rồi vặn chặt, sau đó để đứng trong ngăn riêng."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Nếu đi máy bay"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Nhiều chuyến bay quốc tế chỉ cho mang chất lỏng lên khoang khi mỗi chai không quá 100ml và tất cả nằm gọn trong một túi trong suốt. Quy định có thể khác nhau theo hãng và sân bay, nên hãy xem lại trước ngày bay."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Chọn túi nào"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Đi vài ngày, một chiếc túi mở rộng miệng với hai ba ngăn là đủ. Đi dài ngày hoặc mang nhiều cọ, hãy chọn loại hộp có vách chia để chai lọ không va vào nhau."
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        53,
+        88,
+        11,
+        8
+      ],
+      "keyword": "túi mỹ phẩm",
+      "relatedKeywords": []
+    },
+    {
+      "id": 2,
+      "slug": "do-dung-cho-be-mon-nao-mua-truoc-mon-nao-nen-doi",
+      "title": "Đồ dùng cho bé: món nào mua trước, món nào nên đợi",
+      "topic": "me-be",
+      "published": true,
+      "publishedAt": "2026-12-09T01:00:00.000Z",
+      "updatedAt": "2026-12-09T01:00:00.000Z",
+      "cover": {
+        "name": "do-cho-be-1",
+        "width": 800,
+        "height": 533,
+        "alt": "Hai gói khăn ướt cho bé cạnh gấu bông và đồ chơi gỗ"
+      },
+      "excerpt": "Bé lớn rất nhanh. Mua ít một ở những món theo cỡ và mua sẵn những món dùng mỗi ngày.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Khi chuẩn bị cho bé, điều dễ gặp nhất là mua quá nhiều đồ cùng một cỡ. Hãy chia thành hai nhóm: món tiêu hao dùng mỗi ngày và món theo cỡ, bé mặc vài tháng là chật."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Món dùng hết thì mua dư một chút. Món theo cỡ thì mua ít thôi."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Mua sẵn: khăn ướt, yếm, khăn xô"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Yếm và khăn xô thay liên tục nên có vài chiếc để xoay vòng là hợp lý. Với khăn ướt, hãy chọn loại không mùi và thử một gói trước khi mua cả thùng, vì da mỗi bé phản ứng khác nhau."
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "do-cho-be-2",
+              "width": 800,
+              "height": 533,
+              "alt": "Yếm vải xô cho bé màu trắng và vàng nhạt"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "do-cho-be-3",
+              "width": 800,
+              "height": 533,
+              "alt": "Áo khoác trẻ em màu nâu và màu kem"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Mua ít một: tã, bỉm"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Chọn tã theo cân nặng in trên bao bì, không theo tháng tuổi. Tã vừa khi luồn được hai ngón tay ở bụng và không để lại vết hằn đỏ ở đùi. Bé gần chạm mốc cân nặng trên thì nên chuyển cỡ, đừng mua thêm gói lớn của cỡ cũ."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Đợi theo mùa: áo khoác, quần tất"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Áo khoác nên mua gần lúc cần và rộng hơn một chút để mặc thêm lớp trong. Tránh nút nhỏ, dây dài hoặc chi tiết đính dễ bung vì bé có thể cho vào miệng."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Luôn hỏi bác sĩ khi"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Da bé nổi mẩn, đỏ hoặc trầy kéo dài sau khi đổi tã hay khăn ướt."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Bạn định cho bé dùng vitamin, khoáng chất hoặc thuốc nhỏ mũi."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Bé có tiền sử dị ứng và bạn muốn thử sản phẩm mới."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        82,
+        73,
+        77,
+        79
+      ],
+      "keyword": "đồ dùng cho bé",
+      "relatedKeywords": []
+    },
+    {
+      "id": 1,
+      "slug": "mua-do-online-sau-dieu-nen-xem-truoc-khi-dat",
+      "title": "Mua đồ online: sáu điều nên xem trước khi đặt",
+      "topic": "mua-sam",
+      "published": true,
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "updatedAt": "2026-12-05T01:00:00.000Z",
+      "cover": {
+        "name": "mua-online-1",
+        "width": 870,
+        "height": 580,
+        "alt": "Cô gái đội mũ cói và đeo kính râm đứng trên ban công"
+      },
+      "excerpt": "Ảnh đẹp chưa đủ để quyết định. Sáu bước kiểm tra này mất chưa đến năm phút.",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Một món hàng rẻ vẫn thành đắt nếu mua về không dùng được. Trước khi bấm nút đặt, hãy đi qua sáu điểm dưới đây, nhất là với quần áo và mỹ phẩm."
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Đọc đánh giá ba sao trước. Đó thường là nơi người mua nói thật nhất về cả điểm tốt lẫn điểm chưa tốt."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Sáu điều nên xem"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Phân loại đang chọn: giá thấp nhất thường chỉ áp dụng cho một màu, một cỡ hoặc gói nhỏ nhất."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Kích thước thật tính bằng phân, không chỉ nhìn ảnh."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Ảnh do người mua chụp, để biết màu và chất vải ngoài đời."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Chất liệu hoặc bảng thành phần."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Phí giao hàng và ngày dự kiến nhận."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Điều kiện đổi trả: bao nhiêu ngày, ai trả phí gửi lại."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "mua-online-2",
+              "width": 420,
+              "height": 280,
+              "alt": "Cô gái tạo dáng giữa các mô hình kẹo và kem"
+            }
+          },
+          {
+            "type": "photo",
+            "attrs": {
+              "name": "mua-online-3",
+              "width": 420,
+              "height": 280,
+              "alt": "Người mua cầm điện thoại, xung quanh là nhiều đôi giày"
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Riêng với mỹ phẩm"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Xem tên đầy đủ, dung tích, hạn dùng và thông tin đơn vị chịu trách nhiệm trên nhãn. Hãy cẩn thận với sản phẩm hứa trắng da hoặc hết mụn trong vài ngày. Luôn thử ở một vùng da nhỏ trước."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Khi hàng đến"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Quay lại lúc mở hộp để có bằng chứng nếu hàng sai hoặc hỏng. Kiểm tra số lượng, màu và cỡ trước khi cắt mác. Nếu có vấn đề, hãy báo người bán sớm vì thời hạn đổi trả thường tính từ ngày nhận."
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [],
+      "products": [
+        48,
+        18,
+        92,
+        26
+      ],
+      "keyword": "mua đồ online",
+      "relatedKeywords": []
+    }
+  ]
+}

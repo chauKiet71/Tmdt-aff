@@ -1,0 +1,29 @@
+/* The text while it is being written, close to how the shop shows it. */
+.article-editor .tiptap { min-height: 420px; padding: 20px 28px 40px; outline: none; font-size: 16px; line-height: 1.75; color: #2f2f2f; }
+.article-editor .tiptap > * + * { margin-top: 14px; }
+.article-editor :is(h2, h3) { font-family: var(--font-montserrat); font-weight: 600; line-height: 1.35; color: #171717; }
+.article-editor .tiptap h2 { margin-top: 30px; font-size: 22px; }
+.article-editor .tiptap h3 { margin-top: 22px; font-size: 18px; }
+.article-editor .tiptap > :first-child { margin-top: 0; }
+.article-editor ul { padding-left: 24px; list-style: disc; }
+.article-editor ol { padding-left: 24px; list-style: decimal; }
+.article-editor li + li { margin-top: 4px; }
+.article-editor a { color: #c22121; text-decoration: underline; text-underline-offset: 3px; }
+.article-editor blockquote { padding: 14px 20px; border-left: 3px solid #737373; background: #f6f6f6; font-style: italic; }
+.article-editor hr { border-top: 1px solid #d4d4d4; }
+.article-editor .tableWrapper { overflow-x: auto; }
+.article-editor table { width: 100%; min-width: 420px; border-collapse: collapse; font-size: 15px; }
+.article-editor :is(th, td) { position: relative; min-width: 80px; padding: 8px 12px; border: 1px solid #d4d4d4; text-align: left; vertical-align: top; }
+.article-editor th { background: #f5f5f5; font-weight: 600; }
+.article-editor .selectedCell::after { content: ""; position: absolute; inset: 0; background: rgb(255 69 69 / 0.1); pointer-events: none; }
+.article-editor figure img { max-height: 480px; border-radius: 4px; }
+.article-editor figcaption { margin-top: 6px; font-size: 13px; line-height: 1.4; color: #6b6b6b; }
+.article-editor figcaption[data-missing] { color: #c22121; }
+.article-editor [data-product] { display: flex; align-items: center; gap: 12px; padding: 10px; border: 1px solid #d4d4d4; border-radius: 6px; font-size: 15px; font-weight: 500; line-height: 1.4; }
+.article-editor [data-product] img { width: 48px; height: 48px; border-radius: 4px; }
+.article-editor .ProseMirror-selectednode { outline: 2px solid #ff4545; outline-offset: 3px; }
+.article-editor .is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; color: #a3a3a3; pointer-events: none; }
+
+@media (max-width: 639px) {
+  .article-editor .tiptap { padding-inline: 16px; }
+}

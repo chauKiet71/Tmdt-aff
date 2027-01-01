@@ -1,0 +1,39 @@
+# The shop on a server of its own: the site, and Caddy in front of it for https. Run it through shop.sh; see README.md.
+name: destry
+
+services:
+  app:
+    build:
+      context: ..
+      target: runner
+    restart: unless-stopped
+    environment:
+      NEXT_TELEMETRY_DISABLED: "1"
+      SITE_URL: https://${DOMAIN}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in the .env file}
+    volumes:
+      # Catalogue and uploaded photos. Docker fills it from the image the first time only, so updates keep the shop's data.
+      - data:/app/data
+    # No ports: only Caddy reaches the site, so nobody can go around https.
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in the .env file}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      # Certificates. Losing them on every restart would run into the issuer's limits.
+      - caddy:/data
+
+volumes:
+  data:
+  caddy:

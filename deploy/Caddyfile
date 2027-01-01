@@ -1,0 +1,9 @@
+# Caddy gets and renews the https certificate for the domain by itself.
+{$DOMAIN} {
+	encode zstd gzip
+	# A little above the 15 MB limit for one photo in the admin.
+	request_body {
+		max_size 16MB
+	}
+	reverse_proxy app:3000
+}

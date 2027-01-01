@@ -1,0 +1,24 @@
+| Source URL | Local path | Type |
+| --- | --- | --- |
+| https://htmldemo.net/destry/destry/assets/images/logo/logo.png | public/sites/htmldemo-destry/images/logo/logo.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/slider/slide-1.jpg | public/sites/htmldemo-destry/images/slider/slide-1.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/slider/slide-1-2.jpg | public/sites/htmldemo-destry/images/slider/slide-1-2.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/banner/banner-2.jpg | public/sites/htmldemo-destry/images/banner/banner-2.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/icons/feature-icon-1.png | public/sites/htmldemo-destry/images/icons/feature-icon-1.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/icons/feature-icon-2.png | public/sites/htmldemo-destry/images/icons/feature-icon-2.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/icons/feature-icon-3.png | public/sites/htmldemo-destry/images/icons/feature-icon-3.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/icons/feature-icon-4.png | public/sites/htmldemo-destry/images/icons/feature-icon-4.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/banner/banner-4.jpg | public/sites/htmldemo-destry/images/banner/banner-4.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/banner/banner-5.jpg | public/sites/htmldemo-destry/images/banner/banner-5.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/banner/big-banner.jpg | public/sites/htmldemo-destry/images/banner/big-banner.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/brand-logo/1.png | public/sites/htmldemo-destry/images/brand-logo/1.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/brand-logo/2.png | public/sites/htmldemo-destry/images/brand-logo/2.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/brand-logo/3.png | public/sites/htmldemo-destry/images/brand-logo/3.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/brand-logo/4.png | public/sites/htmldemo-destry/images/brand-logo/4.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/brand-logo/5.png | public/sites/htmldemo-destry/images/brand-logo/5.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/fonts/pe-icon-7-stroke/Pe-icon-7-stroke.woff?d7yf1v | public/sites/htmldemo-destry/fonts/pe-icon-7-stroke/Pe-icon-7-stroke.woff | font/woff |
+| https://htmldemo.net/destry/destry/assets/fonts/fontAwesome/fontawesome-webfont.woff2?v=4.7.0 | public/sites/htmldemo-destry/fonts/fontAwesome/fontawesome-webfont.woff2 | font/woff2 |
+| https://htmldemo.net/destry/destry/assets/images/review/1.jpg | public/sites/htmldemo-destry/images/review/1.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/blog/blog-details/1.jpg | public/sites/htmldemo-destry/images/blog/mua-online-1.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/blog/blog-details/2.jpg | public/sites/htmldemo-destry/images/blog/mua-online-2.webp | image/webp |
+| https://htmldemo.net/destry/destry/assets/images/blog/blog-details/3.jpg | public/sites/htmldemo-destry/images/blog/mua-online-3.webp | image/webp |

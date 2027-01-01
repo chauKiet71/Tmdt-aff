@@ -1,0 +1,2021 @@
+{
+  "nextId": 101,
+  "categories": [
+    {
+      "id": "beauty",
+      "label": "Chăm sóc sắc đẹp",
+      "groups": [
+        {
+          "id": "mi-gia",
+          "label": "Mi giả"
+        },
+        {
+          "id": "trang-diem",
+          "label": "Trang điểm mắt, mày"
+        },
+        {
+          "id": "cham-soc-da",
+          "label": "Chăm sóc da"
+        },
+        {
+          "id": "dau-goi",
+          "label": "Dầu gội"
+        },
+        {
+          "id": "nuoc-hoa",
+          "label": "Nước hoa & xịt thơm"
+        },
+        {
+          "id": "kem-danh-rang",
+          "label": "Kem đánh răng"
+        },
+        {
+          "id": "bang-ve-sinh",
+          "label": "Băng vệ sinh"
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "label": "Trang phục nữ",
+      "sizes": true,
+      "groups": [
+        {
+          "id": "ao-giu-nhiet",
+          "label": "Áo giữ nhiệt & áo len"
+        },
+        {
+          "id": "ao-thun",
+          "label": "Áo thun & áo hai dây"
+        },
+        {
+          "id": "quan-jeans",
+          "label": "Quần jeans & kaki"
+        },
+        {
+          "id": "quan-thun",
+          "label": "Legging & quần thun"
+        },
+        {
+          "id": "vay-dam",
+          "label": "Chân váy & đầm"
+        },
+        {
+          "id": "do-lot",
+          "label": "Đồ lót & tất"
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "label": "Phụ kiện thời trang",
+      "groups": [
+        {
+          "id": "kep-toc",
+          "label": "Kẹp & phụ kiện tóc"
+        },
+        {
+          "id": "khan-choang",
+          "label": "Khăn choàng cổ"
+        },
+        {
+          "id": "gang-tay",
+          "label": "Găng tay"
+        },
+        {
+          "id": "moc-khoa",
+          "label": "Móc khóa & charm"
+        },
+        {
+          "id": "nhan-vong",
+          "label": "Nhẫn & đồ dùng cho vòng"
+        },
+        {
+          "id": "phu-kien-khac",
+          "label": "Phụ kiện khác"
+        }
+      ]
+    },
+    {
+      "id": "bags",
+      "label": "Hành lý & túi xách",
+      "groups": [
+        {
+          "id": "tui-xach",
+          "label": "Túi xách & túi đeo chéo"
+        },
+        {
+          "id": "tui-tote",
+          "label": "Túi tote"
+        },
+        {
+          "id": "vi",
+          "label": "Ví"
+        },
+        {
+          "id": "balo",
+          "label": "Balo"
+        },
+        {
+          "id": "tui-du-lich",
+          "label": "Túi du lịch"
+        },
+        {
+          "id": "tui-my-pham",
+          "label": "Túi đựng mỹ phẩm"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "label": "Mẹ & bé",
+      "groups": [
+        {
+          "id": "ta-bim",
+          "label": "Tã & bỉm"
+        },
+        {
+          "id": "khan-uot",
+          "label": "Khăn ướt"
+        },
+        {
+          "id": "quan-ao-be",
+          "label": "Quần áo & yếm"
+        },
+        {
+          "id": "cham-soc-be",
+          "label": "Chăm sóc bé"
+        },
+        {
+          "id": "khau-trang-be",
+          "label": "Khẩu trang trẻ em"
+        }
+      ]
+    },
+    {
+      "id": "jewelry",
+      "label": "Trang sức",
+      "groups": [
+        {
+          "id": "bong-tai",
+          "label": "Bông tai"
+        }
+      ]
+    },
+    {
+      "id": "modest",
+      "label": "Thời trang Hồi giáo",
+      "sizes": true,
+      "groups": [
+        {
+          "id": "ao-khoac",
+          "label": "Áo khoác"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "slug": "mi-gia-cum-faneyes-khong-san-keo",
+      "name": "Mi giả cụm FANEYES không sẵn keo",
+      "group": "mi-gia",
+      "price": 24239,
+      "oldPrice": 48000,
+      "sold": 176752,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737229642517939441?region=VN&locale=vi",
+      "photos": [
+        "001",
+        "001-2",
+        "001-3",
+        "001-4",
+        "001-5",
+        "001-6",
+        "001-7",
+        "001-8"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "dau-goi-thao-duoc-phuc-hoi-herbal-repair-50g",
+      "name": "Dầu gội thảo dược phục hồi Herbal Repair 50g",
+      "group": "dau-goi",
+      "price": 34428,
+      "oldPrice": 100000,
+      "sold": 148480,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736746630625265657?region=VN&locale=vi",
+      "photos": [
+        "002",
+        "002-2",
+        "002-3",
+        "002-4",
+        "002-5"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "kep-toc-cong-chua-tao-phong",
+      "name": "Kẹp tóc công chúa tạo phồng",
+      "group": "kep-toc",
+      "price": 14141,
+      "oldPrice": 34398,
+      "sold": 128831,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738341015681861161?region=VN&locale=vi",
+      "photos": [
+        "003",
+        "003-2",
+        "003-3",
+        "003-4",
+        "003-5",
+        "003-6",
+        "003-7",
+        "003-8",
+        "003-9"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "mi-gia-san-keo-10-hang-meyhoa",
+      "name": "Mi giả sẵn keo 10 hàng MEYHOA",
+      "group": "mi-gia",
+      "price": 36725,
+      "oldPrice": 39999,
+      "sold": 123290,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737619743211422873?region=VN&locale=vi",
+      "photos": [
+        "004",
+        "004-2",
+        "004-3",
+        "004-4",
+        "004-5"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "kem-duong-trang-da-lumi-white-6g",
+      "name": "Kem dưỡng trắng da Lumi White 6g",
+      "group": "cham-soc-da",
+      "price": 151486,
+      "oldPrice": 250000,
+      "sold": 122299,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738168976461825291?region=VN&locale=vi",
+      "photos": [
+        "005",
+        "005-2",
+        "005-3",
+        "005-4",
+        "005-5",
+        "005-6"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "kem-danh-rang-kingbaby-lysozyme-huong-buoi-chanh-day-100g",
+      "name": "Kem đánh răng KINGBABY Lysozyme hương bưởi chanh dây 100g",
+      "group": "kem-danh-rang",
+      "price": 60601,
+      "oldPrice": 100000,
+      "sold": 106492,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735434824617395774?region=VN&locale=vi",
+      "photos": [
+        "006",
+        "006-2",
+        "006-3",
+        "006-4",
+        "006-5",
+        "006-6",
+        "006-7",
+        "006-8"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "mi-gia-san-keo-milai-tu-nhien-day-dep",
+      "name": "Mi giả sẵn keo MILAI tự nhiên, dày đẹp",
+      "group": "mi-gia",
+      "price": 28010,
+      "oldPrice": 53000,
+      "sold": 104668,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735003765990655573?region=VN&locale=vi",
+      "photos": [
+        "007",
+        "007-2",
+        "007-3",
+        "007-4",
+        "007-5",
+        "007-6",
+        "007-7",
+        "007-8"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "dao-tia-long-may-2-dau",
+      "name": "Dao tỉa lông mày 2 đầu",
+      "group": "trang-diem",
+      "price": 16935,
+      "oldPrice": 33542,
+      "sold": 97166,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736383984333259931?region=VN&locale=vi",
+      "photos": [
+        "008",
+        "008-2",
+        "008-3",
+        "008-4",
+        "008-5",
+        "008-6",
+        "008-7",
+        "008-8"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "kem-danh-rang-p-s-ultra-white-100g",
+      "name": "Kem đánh răng P/S Ultra White 100g",
+      "group": "kem-danh-rang",
+      "price": 83832,
+      "oldPrice": 119000,
+      "sold": 89408,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736313981494002697?region=VN&locale=vi",
+      "photos": [
+        "009",
+        "009-2",
+        "009-3",
+        "009-4",
+        "009-5",
+        "009-6",
+        "009-7"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "nuoc-hoa-tham-kin-nu-synkiss-5ml",
+      "name": "Nước hoa thầm kín nữ Synkiss 5ml",
+      "group": "nuoc-hoa",
+      "price": 86958,
+      "sold": 87990,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738692042429007744?region=VN&locale=vi",
+      "photos": [
+        "010",
+        "010-2",
+        "010-3",
+        "010-4"
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "but-ke-mat-dang-gel-mau-jmcy",
+      "name": "Bút kẻ mắt dạng gel màu JMCY",
+      "group": "trang-diem",
+      "price": 35508,
+      "oldPrice": 238000,
+      "sold": 86330,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731479982243219356?region=VN&locale=vi",
+      "photos": [
+        "011",
+        "011-2",
+        "011-3",
+        "011-4",
+        "011-5",
+        "011-6",
+        "011-7"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "ao-lot-nu-cup-ngang-visecretbra",
+      "name": "Áo lót nữ cúp ngang VISECRETBRA",
+      "group": "do-lot",
+      "price": 9079,
+      "oldPrice": 30000,
+      "sold": 83011,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736508303321171278?region=VN&locale=vi",
+      "photos": [
+        "012",
+        "012-2",
+        "012-3",
+        "012-4",
+        "012-5",
+        "012-6",
+        "012-7",
+        "012-8",
+        "012-9"
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "mi-gia-san-keo-mi-xinh",
+      "name": "Mi giả sẵn keo Mi Xinh",
+      "group": "mi-gia",
+      "price": 20185,
+      "oldPrice": 26800,
+      "sold": 82920,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737097089815053943?region=VN&locale=vi",
+      "photos": [
+        "013",
+        "013-2",
+        "013-3",
+        "013-4",
+        "013-5",
+        "013-6"
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "ao-thun-giu-nhiet-nu-co-lo-dai-tay-justdun-c20",
+      "name": "Áo thun giữ nhiệt nữ cổ lọ dài tay JUSTDUN C20",
+      "group": "ao-giu-nhiet",
+      "price": 48984,
+      "oldPrice": 65000,
+      "sold": 82445,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731142676154714954?region=VN&locale=vi",
+      "photos": [
+        "014",
+        "014-2",
+        "014-3",
+        "014-4",
+        "014-5",
+        "014-6",
+        "014-7",
+        "014-8"
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "mi-gia-san-keo-10-hang-milai-day-tu-nhien",
+      "name": "Mi giả sẵn keo 10 hàng MILAI, dày tự nhiên",
+      "group": "mi-gia",
+      "price": 30296,
+      "oldPrice": 47900,
+      "sold": 82217,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737410632206288705?region=VN&locale=vi",
+      "photos": [
+        "015",
+        "015-2",
+        "015-3",
+        "015-4"
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "tat-bao-dui-giu-am-dau-goi",
+      "name": "Tất bao đùi giữ ấm đầu gối",
+      "group": "do-lot",
+      "price": 30316,
+      "oldPrice": 50000,
+      "sold": 80536,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737281365191656657?region=VN&locale=vi",
+      "photos": [
+        "016",
+        "016-2",
+        "016-3",
+        "016-4",
+        "016-5",
+        "016-6",
+        "016-7"
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "tui-tote-chong-tham-nuoc-mercy-trust",
+      "name": "Túi tote chống thấm nước Mercy Trust",
+      "group": "tui-tote",
+      "price": 151505,
+      "sold": 78607,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735597278495606641?region=VN&locale=vi",
+      "photos": [
+        "017",
+        "017-2",
+        "017-3",
+        "017-4"
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "nuoc-hoa-hong-ice-lerskin-7-glycolic-acid-200ml",
+      "name": "Nước hoa hồng ICE LERSKIN 7% Glycolic Acid 200ml",
+      "group": "cham-soc-da",
+      "price": 89876,
+      "oldPrice": 298000,
+      "sold": 77628,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730787490580368366?region=VN&locale=vi",
+      "photos": [
+        "018",
+        "018-2",
+        "018-3",
+        "018-4",
+        "018-5"
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "ao-2-day-that-eo-ceydi",
+      "name": "Áo 2 dây thắt eo Ceydi",
+      "group": "ao-thun",
+      "price": 20197,
+      "oldPrice": 29999,
+      "sold": 74548,
+      "buyUrl": "https://shop.tiktok.com/view/product/1732420866735703819?region=VN&locale=vi",
+      "photos": [
+        "019",
+        "019-2",
+        "019-3",
+        "019-4",
+        "019-5",
+        "019-6",
+        "019-7",
+        "019-8",
+        "019-9"
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "long-mi-gia-san-keo-lookme-star-mi-cong-c",
+      "name": "Lông mi giả sẵn keo Lookme Star, mi cong C",
+      "group": "mi-gia",
+      "price": 24997,
+      "oldPrice": 69000,
+      "sold": 73499,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731462528689145931?region=VN&locale=vi",
+      "photos": [
+        "020",
+        "020-2",
+        "020-3",
+        "020-4",
+        "020-5",
+        "020-6",
+        "020-7"
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "bang-ve-sinh-thao-duoc-snow-lotus-cottonday",
+      "name": "Băng vệ sinh thảo dược Snow Lotus Cottonday",
+      "group": "bang-ve-sinh",
+      "price": 53484,
+      "oldPrice": 130000,
+      "sold": 71920,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733034892681316026?region=VN&locale=vi",
+      "photos": [
+        "021",
+        "021-2",
+        "021-3",
+        "021-4",
+        "021-5",
+        "021-6",
+        "021-7"
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "chan-vay-kaki-nu-cap-cao-co-tui",
+      "name": "Chân váy kaki nữ cạp cao có túi",
+      "group": "vay-dam",
+      "price": 89086,
+      "sold": 70225,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737719523250111960?region=VN&locale=vi",
+      "photos": [
+        "022",
+        "022-2",
+        "022-3",
+        "022-4",
+        "022-5",
+        "022-6",
+        "022-7",
+        "022-8"
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "mi-gia-san-keo-faneyes",
+      "name": "Mi giả sẵn keo FANEYES",
+      "group": "mi-gia",
+      "price": 23995,
+      "sold": 70018,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731532531219465457?region=VN&locale=vi",
+      "photos": [
+        "023",
+        "023-2",
+        "023-3",
+        "023-4",
+        "023-5",
+        "023-6",
+        "023-7",
+        "023-8"
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "dau-goi-hoa-buoi-thorakao-500ml",
+      "name": "Dầu gội hoa bưởi Thorakao 500ml",
+      "group": "dau-goi",
+      "price": 79755,
+      "sold": 69001,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730954302026582741?region=VN&locale=vi",
+      "photos": [
+        "024",
+        "024-2",
+        "024-3"
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "mi-gia-tu-dinh-10-hang-milai",
+      "name": "Mi giả tự dính 10 hàng MILAI",
+      "group": "mi-gia",
+      "price": 24239,
+      "sold": 68837,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734303732683343681?region=VN&locale=vi",
+      "photos": [
+        "025",
+        "025-2",
+        "025-3",
+        "025-4"
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "xit-thom-body-mist-pinktwo-105ml",
+      "name": "Xịt thơm body mist Pinktwo 105ml",
+      "group": "nuoc-hoa",
+      "price": 120185,
+      "sold": 67567,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734837351761545189?region=VN&locale=vi",
+      "photos": [
+        "026",
+        "026-2",
+        "026-3",
+        "026-4",
+        "026-5",
+        "026-6",
+        "026-7",
+        "026-8"
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "quan-ong-loe-nu-tam-long-tho-cap-cao",
+      "name": "Quần ống loe nữ tăm lông thỏ cạp cao",
+      "group": "quan-thun",
+      "price": 106054,
+      "sold": 67250,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738086067977094631?region=VN&locale=vi",
+      "photos": [
+        "027",
+        "027-2",
+        "027-3",
+        "027-4",
+        "027-5"
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "kep-toc-mai-giot-nuoc-ngoi-sao-dinh-da",
+      "name": "Kẹp tóc mái giọt nước, ngôi sao đính đá",
+      "group": "kep-toc",
+      "price": 14134,
+      "sold": 66324,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737938892536579829?region=VN&locale=vi",
+      "photos": [
+        "028",
+        "028-2",
+        "028-3",
+        "028-4",
+        "028-5",
+        "028-6",
+        "028-7",
+        "028-8",
+        "028-9"
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "mi-gia-san-keo-6-hang-yuer-yr01",
+      "name": "Mi giả sẵn keo 6 hàng YUER YR01",
+      "group": "mi-gia",
+      "price": 58474,
+      "sold": 64504,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737500575487002524?region=VN&locale=vi",
+      "photos": [
+        "029",
+        "029-2",
+        "029-3",
+        "029-4",
+        "029-5",
+        "029-6",
+        "029-7"
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "quan-jeans-nu-ong-xuong-cap-cao",
+      "name": "Quần jeans nữ ống xuông cạp cao",
+      "group": "quan-jeans",
+      "price": 119201,
+      "sold": 62008,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736762090344777206?region=VN&locale=vi",
+      "photos": [
+        "030",
+        "030-2",
+        "030-3",
+        "030-4",
+        "030-5",
+        "030-6",
+        "030-7"
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "ao-2-day-nu-vien-co-phoi-ren-daalaa",
+      "name": "Áo 2 dây nữ viền cổ phối ren DaaLaa",
+      "group": "ao-thun",
+      "price": 57562,
+      "sold": 59602,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737428551845578711?region=VN&locale=vi",
+      "photos": [
+        "031",
+        "031-2",
+        "031-3",
+        "031-4",
+        "031-5",
+        "031-6",
+        "031-7",
+        "031-8",
+        "031-9"
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "ao-thun-giu-nhiet-nu-co-tron-justdun-a8",
+      "name": "Áo thun giữ nhiệt nữ cổ tròn JUSTDUN A8",
+      "group": "ao-giu-nhiet",
+      "price": 43435,
+      "sold": 59578,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731106974386195274?region=VN&locale=vi",
+      "photos": [
+        "032",
+        "032-2",
+        "032-3",
+        "032-4",
+        "032-5",
+        "032-6",
+        "032-7"
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "khan-quang-co-soc-nam-nu-qo-k62",
+      "name": "Khăn quàng cổ sọc nam nữ QO K62",
+      "group": "khan-choang",
+      "price": 59108,
+      "sold": 58590,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729934580397738675?region=VN&locale=vi",
+      "photos": [
+        "033",
+        "033-2",
+        "033-3",
+        "033-4",
+        "033-5",
+        "033-6",
+        "033-7"
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "ao-that-eo-om-body-co-tron-byjane-315",
+      "name": "Áo thắt eo ôm body cổ tròn BYJANE 315",
+      "group": "ao-thun",
+      "price": 29798,
+      "sold": 57819,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731897625963104941?region=VN&locale=vi",
+      "photos": [
+        "034",
+        "034-2",
+        "034-3",
+        "034-4",
+        "034-5",
+        "034-6",
+        "034-7",
+        "034-8",
+        "034-9"
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "khan-uot-baby-ruby-wipes-combo-10-goi",
+      "name": "Khăn ướt Baby Ruby Wipes, combo 10 gói",
+      "group": "khan-uot",
+      "price": 47204,
+      "sold": 56736,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736700929052936119?region=VN&locale=vi",
+      "photos": [
+        "035",
+        "035-2",
+        "035-3"
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "ta-em-be-sieu-mong-sumikko-50-mieng",
+      "name": "Tã em bé siêu mỏng SUMIKKO, 50 miếng",
+      "group": "ta-bim",
+      "price": 91900,
+      "sold": 54620,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735805352820967073?region=VN&locale=vi",
+      "photos": [
+        "036",
+        "036-2",
+        "036-3",
+        "036-4",
+        "036-5",
+        "036-6",
+        "036-7",
+        "036-8",
+        "036-9"
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "kep-toc-cang-cua-nham-kieu-song",
+      "name": "Kẹp tóc càng cua nhám kiểu sóng",
+      "group": "kep-toc",
+      "price": 11816,
+      "sold": 50165,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736360409289557700?region=VN&locale=vi",
+      "photos": [
+        "037",
+        "037-2",
+        "037-3",
+        "037-4",
+        "037-5",
+        "037-6",
+        "037-7",
+        "037-8"
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "quan-sooc-nu-the-thao-qenya-fitness-luxury",
+      "name": "Quần sooc nữ thể thao QENYA Fitness Luxury",
+      "group": "quan-thun",
+      "price": 44335,
+      "sold": 49877,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736961807990687384?region=VN&locale=vi",
+      "photos": [
+        "038",
+        "038-2",
+        "038-3",
+        "038-4",
+        "038-5",
+        "038-6",
+        "038-7",
+        "038-8"
+      ]
+    },
+    {
+      "id": 39,
+      "slug": "khan-choang-co-nam-nu-cashmere",
+      "name": "Khăn choàng cổ nam nữ cashmere",
+      "group": "khan-choang",
+      "price": 101708,
+      "sold": 48668,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738899115756521139?region=VN&locale=vi",
+      "photos": [
+        "039",
+        "039-2",
+        "039-3",
+        "039-4",
+        "039-5",
+        "039-6",
+        "039-7",
+        "039-8",
+        "039-9"
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "quan-jeans-nu-ong-xuong-cap-cao-gau-to",
+      "name": "Quần jeans nữ ống xuông cạp cao Gấu To",
+      "group": "quan-jeans",
+      "price": 116165,
+      "sold": 47840,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738575945930868214?region=VN&locale=vi",
+      "photos": [
+        "040",
+        "040-2",
+        "040-3",
+        "040-4",
+        "040-5",
+        "040-6",
+        "040-7",
+        "040-8",
+        "040-9"
+      ]
+    },
+    {
+      "id": 41,
+      "slug": "ao-thun-nu-giu-nhiet-co-lo-byjane-850",
+      "name": "Áo thun nữ giữ nhiệt cổ lọ BYJANE 850",
+      "group": "ao-giu-nhiet",
+      "price": 44336,
+      "sold": 43736,
+      "buyUrl": "https://shop.tiktok.com/view/product/1732295271565854381?region=VN&locale=vi",
+      "photos": [
+        "041",
+        "041-2",
+        "041-3",
+        "041-4",
+        "041-5",
+        "041-6",
+        "041-7",
+        "041-8"
+      ]
+    },
+    {
+      "id": 42,
+      "slug": "ao-giu-nhiet-nu-thun-len-long-tho-co-phoi-ren",
+      "name": "Áo giữ nhiệt nữ thun len lông thỏ cổ phối ren",
+      "group": "ao-giu-nhiet",
+      "price": 99634,
+      "sold": 42336,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733826239140693479?region=VN&locale=vi",
+      "photos": [
+        "042",
+        "042-2",
+        "042-3",
+        "042-4",
+        "042-5",
+        "042-6"
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "quan-legging-dinh-hinh-nu-cap-cao-ockis",
+      "name": "Quần legging định hình nữ cạp cao OCKIS",
+      "group": "quan-thun",
+      "price": 87848,
+      "sold": 41863,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731758474028943752?region=VN&locale=vi",
+      "photos": [
+        "043",
+        "043-2",
+        "043-3",
+        "043-4",
+        "043-5",
+        "043-6",
+        "043-7"
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "ao-len-co-nua-cai-nut-feliz",
+      "name": "Áo len cổ nửa cài nút FELIZ",
+      "group": "ao-giu-nhiet",
+      "price": 170714,
+      "sold": 39908,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737902222979008170?region=VN&locale=vi",
+      "photos": [
+        "044",
+        "044-2",
+        "044-3",
+        "044-4",
+        "044-5",
+        "044-6",
+        "044-7",
+        "044-8",
+        "044-9"
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "khan-choang-co-nu-sky-cashmere",
+      "name": "Khăn choàng cổ nữ Sky Cashmere",
+      "group": "khan-choang",
+      "price": 70595,
+      "sold": 39645,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730817952831408990?region=VN&locale=vi",
+      "photos": [
+        "045",
+        "045-2",
+        "045-3",
+        "045-4",
+        "045-5",
+        "045-6",
+        "045-7",
+        "045-8",
+        "045-9"
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "dam-ong-cup-nguc-dang-chu-a",
+      "name": "Đầm ống cúp ngực dáng chữ A",
+      "group": "vay-dam",
+      "price": 85850,
+      "sold": 38896,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738311740602746572?region=VN&locale=vi",
+      "photos": [
+        "046",
+        "046-2",
+        "046-3",
+        "046-4",
+        "046-5",
+        "046-6",
+        "046-7",
+        "046-8",
+        "046-9"
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "day-that-lung-co-gian-cho-quan-jean-nu",
+      "name": "Dây thắt lưng co giãn cho quần jean nữ",
+      "group": "phu-kien-khac",
+      "price": 27271,
+      "sold": 38858,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731834318565770405?region=VN&locale=vi",
+      "photos": [
+        "047",
+        "047-2",
+        "047-3",
+        "047-4",
+        "047-5",
+        "047-6",
+        "047-7",
+        "047-8",
+        "047-9"
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "ao-thun-boxy-unisex-whimsy",
+      "name": "Áo thun boxy unisex Whimsy",
+      "group": "ao-thun",
+      "price": 141297,
+      "sold": 38850,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738473973502215680?region=VN&locale=vi",
+      "photos": [
+        "048",
+        "048-2",
+        "048-3",
+        "048-4",
+        "048-5",
+        "048-6",
+        "048-7",
+        "048-8"
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "quan-leggings-nu-long-cuu-soc-den-xam",
+      "name": "Quần leggings nữ lông cừu sọc đen xám",
+      "group": "quan-thun",
+      "price": 82050,
+      "sold": 38769,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738506073709774237?region=VN&locale=vi",
+      "photos": [
+        "049",
+        "049-2",
+        "049-3",
+        "049-4",
+        "049-5",
+        "049-6",
+        "049-7",
+        "049-8",
+        "049-9"
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "quan-kaki-jean-ong-rong-unisex-calem-club",
+      "name": "Quần kaki jean ống rộng unisex Calem.Club",
+      "group": "quan-jeans",
+      "price": 232318,
+      "sold": 38666,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729687111872383588?region=VN&locale=vi",
+      "photos": [
+        "050",
+        "050-2",
+        "050-3",
+        "050-4",
+        "050-5",
+        "050-6",
+        "050-7",
+        "050-8",
+        "050-9"
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "khan-quang-co-nam-nu-k33-k62",
+      "name": "Khăn quàng cổ nam nữ K33, K62",
+      "group": "khan-choang",
+      "price": 67984,
+      "sold": 34295,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729717273306106547?region=VN&locale=vi",
+      "photos": [
+        "051",
+        "051-2",
+        "051-3",
+        "051-4",
+        "051-5",
+        "051-6",
+        "051-7",
+        "051-8"
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "kem-duong-mui-cho-be-kangaroo-jack-14ml",
+      "name": "Kem dưỡng mũi cho bé Kangaroo Jack 14ml",
+      "group": "cham-soc-be",
+      "price": 161588,
+      "sold": 33993,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737679089955866267?region=VN&locale=vi",
+      "photos": [
+        "052",
+        "052-2",
+        "052-3",
+        "052-4",
+        "052-5",
+        "052-6",
+        "052-7"
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "tui-dung-my-pham-du-lich-3-ngan",
+      "name": "Túi đựng mỹ phẩm du lịch 3 ngăn",
+      "group": "tui-my-pham",
+      "price": 40240,
+      "sold": 31651,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729597146702842521?region=VN&locale=vi",
+      "photos": [
+        "053",
+        "053-2",
+        "053-3",
+        "053-4",
+        "053-5",
+        "053-6",
+        "053-7",
+        "053-8",
+        "053-9"
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "gang-tay-nu-lot-long-cuu",
+      "name": "Găng tay nữ lót lông cừu",
+      "group": "gang-tay",
+      "price": 42399,
+      "sold": 30766,
+      "buyUrl": "https://shop.tiktok.com/view/product/1732290160684533350?region=VN&locale=vi",
+      "photos": [
+        "054",
+        "054-2",
+        "054-3",
+        "054-4",
+        "054-5",
+        "054-6"
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "moc-khoa-nhung-toothless-light-fury",
+      "name": "Móc khóa nhung Toothless & Light Fury",
+      "group": "moc-khoa",
+      "price": 23225,
+      "sold": 30238,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737266454876554793?region=VN&locale=vi",
+      "photos": [
+        "055",
+        "055-2",
+        "055-3",
+        "055-4",
+        "055-5",
+        "055-6",
+        "055-7",
+        "055-8"
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "khan-uot-mool-100-to-thung-10-goi",
+      "name": "Khăn ướt MOOL 100 tờ, thùng 10 gói",
+      "group": "khan-uot",
+      "price": 141998,
+      "sold": 29044,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731808118936601622?region=VN&locale=vi",
+      "photos": [
+        "056",
+        "056-2",
+        "056-3",
+        "056-4",
+        "056-5"
+      ]
+    },
+    {
+      "id": 57,
+      "slug": "gang-tay-lot-ni-chong-gio-cam-ung-ngon",
+      "name": "Găng tay lót nỉ chống gió, cảm ứng ngón",
+      "group": "gang-tay",
+      "price": 70697,
+      "sold": 28812,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731175014102370513?region=VN&locale=vi",
+      "photos": [
+        "057",
+        "057-2",
+        "057-3",
+        "057-4",
+        "057-5",
+        "057-6",
+        "057-7"
+      ]
+    },
+    {
+      "id": 58,
+      "slug": "hop-dung-kinh-cung-chong-soc",
+      "name": "Hộp đựng kính cứng chống sốc",
+      "group": "phu-kien-khac",
+      "price": 35333,
+      "sold": 28642,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737550011508426656?region=VN&locale=vi",
+      "photos": [
+        "058",
+        "058-2"
+      ]
+    },
+    {
+      "id": 59,
+      "slug": "kep-toc-ngoi-sao-giot-nuoc-dinh-da",
+      "name": "Kẹp tóc ngôi sao, giọt nước đính đá",
+      "group": "kep-toc",
+      "price": 12116,
+      "sold": 28229,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738232844059247680?region=VN&locale=vi",
+      "photos": [
+        "059",
+        "059-2",
+        "059-3",
+        "059-4",
+        "059-5",
+        "059-6",
+        "059-7",
+        "059-8"
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "charm-chu-duc-mini-handmade",
+      "name": "Charm chữ đục mini handmade",
+      "group": "moc-khoa",
+      "price": 5039,
+      "sold": 26997,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733125994356180429?region=VN&locale=vi",
+      "photos": [
+        "060",
+        "060-2",
+        "060-3",
+        "060-4",
+        "060-5",
+        "060-6",
+        "060-7",
+        "060-8"
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "gim-xuoc-no-du-mau",
+      "name": "Gim, xược nơ đủ màu",
+      "group": "kep-toc",
+      "price": 13125,
+      "sold": 26848,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735629903160182517?region=VN&locale=vi",
+      "photos": [
+        "061",
+        "061-2",
+        "061-3",
+        "061-4",
+        "061-5",
+        "061-6",
+        "061-7",
+        "061-8",
+        "061-9"
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "nhan-nu-bac-dinh-da-lc-jewelry",
+      "name": "Nhẫn nữ bạc đính đá LC Jewelry",
+      "group": "nhan-vong",
+      "price": 231120,
+      "sold": 26581,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733837332704232514?region=VN&locale=vi",
+      "photos": [
+        "062",
+        "062-2",
+        "062-3",
+        "062-4",
+        "062-5",
+        "062-6",
+        "062-7",
+        "062-8"
+      ]
+    },
+    {
+      "id": 63,
+      "slug": "nu-que-an-lanh-thanh-tay-vong",
+      "name": "Nụ quế An Lành thanh tẩy vòng",
+      "group": "nhan-vong",
+      "price": 89761,
+      "sold": 26505,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735691413877982786?region=VN&locale=vi",
+      "photos": [
+        "063"
+      ]
+    },
+    {
+      "id": 64,
+      "slug": "kep-toc-bb-kieu-luoc",
+      "name": "Kẹp tóc BB kiểu lược",
+      "group": "kep-toc",
+      "price": 22734,
+      "sold": 26501,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735656090784597472?region=VN&locale=vi",
+      "photos": [
+        "064",
+        "064-2",
+        "064-3",
+        "064-4",
+        "064-5",
+        "064-6",
+        "064-7"
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "khau-trang-5d-luna",
+      "name": "Khẩu trang 5D LUNA",
+      "group": "phu-kien-khac",
+      "price": 10603,
+      "sold": 26396,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735921674899195791?region=VN&locale=vi",
+      "photos": [
+        "065",
+        "065-2",
+        "065-3",
+        "065-4",
+        "065-5",
+        "065-6",
+        "065-7",
+        "065-8",
+        "065-9"
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "vi-nu-phong-cach-han-quoc-kineda",
+      "name": "Ví nữ phong cách Hàn Quốc KINEDA",
+      "group": "vi",
+      "price": 38277,
+      "sold": 26004,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738439909427152081?region=VN&locale=vi",
+      "photos": [
+        "066",
+        "066-2",
+        "066-3",
+        "066-4",
+        "066-5",
+        "066-6",
+        "066-7",
+        "066-8",
+        "066-9"
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "kep-toc-khong-lo-dai-28cm",
+      "name": "Kẹp tóc khổng lồ dài 28cm",
+      "group": "kep-toc",
+      "price": 15148,
+      "sold": 25899,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736551992783045892?region=VN&locale=vi",
+      "photos": [
+        "067",
+        "067-2",
+        "067-3",
+        "067-4",
+        "067-5",
+        "067-6",
+        "067-7",
+        "067-8",
+        "067-9"
+      ]
+    },
+    {
+      "id": 68,
+      "slug": "bim-bejoyle-dream-combo-2-bich",
+      "name": "Bỉm Bejoyle Dream, combo 2 bịch",
+      "group": "ta-bim",
+      "price": 314126,
+      "sold": 24178,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734668228888855732?region=VN&locale=vi",
+      "photos": [
+        "068",
+        "068-2",
+        "068-3",
+        "068-4"
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "tui-tote-da-mem-size-lon-kem-moc-gau",
+      "name": "Túi tote da mềm size lớn kèm móc gấu",
+      "group": "tui-tote",
+      "price": 59491,
+      "sold": 23584,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731571529642903238?region=VN&locale=vi",
+      "photos": [
+        "069",
+        "069-2",
+        "069-3",
+        "069-4",
+        "069-5",
+        "069-6",
+        "069-7"
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "khan-uot-babywipes-combo-10-goi",
+      "name": "Khăn ướt Babywipes, combo 10 gói",
+      "group": "khan-uot",
+      "price": 52516,
+      "sold": 23031,
+      "buyUrl": "https://shop.tiktok.com/view/product/1732345348363486818?region=VN&locale=vi",
+      "photos": [
+        "070",
+        "070-2",
+        "070-3",
+        "070-4"
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "tui-xach-du-lich-da-ni-da-nang",
+      "name": "Túi xách du lịch dạ nỉ đa năng",
+      "group": "tui-du-lich",
+      "price": 39386,
+      "sold": 21774,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730032110933739809?region=VN&locale=vi",
+      "photos": [
+        "071",
+        "071-2",
+        "071-3",
+        "071-4",
+        "071-5",
+        "071-6",
+        "071-7",
+        "071-8",
+        "071-9"
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "tui-deo-cheo-nu-day-rut-da-mem-size-20",
+      "name": "Túi đeo chéo nữ dây rút da mềm size 20",
+      "group": "tui-xach",
+      "price": 60605,
+      "sold": 21028,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738055198584833856?region=VN&locale=vi",
+      "photos": [
+        "072",
+        "072-2",
+        "072-3",
+        "072-4",
+        "072-5",
+        "072-6",
+        "072-7",
+        "072-8",
+        "072-9"
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "yem-xo-muslin-hoa-tiet-cho-be-combo-5-chiec",
+      "name": "Yếm xô muslin họa tiết cho bé, combo 5 chiếc",
+      "group": "quan-ao-be",
+      "price": 18175,
+      "sold": 20782,
+      "buyUrl": "https://shop.tiktok.com/view/product/1732330137480300157?region=VN&locale=vi",
+      "photos": [
+        "073",
+        "073-2",
+        "073-3",
+        "073-4",
+        "073-5",
+        "073-6",
+        "073-7",
+        "073-8",
+        "073-9"
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "body-long-nhung-lien-mu-cho-be",
+      "name": "Body lông nhung liền mũ cho bé",
+      "group": "quan-ao-be",
+      "price": 138826,
+      "sold": 19395,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729675591942966179?region=VN&locale=vi",
+      "photos": [
+        "074",
+        "074-2",
+        "074-3",
+        "074-4",
+        "074-5",
+        "074-6",
+        "074-7",
+        "074-8"
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "ban-chai-danh-rang-tre-em-flashpai",
+      "name": "Bàn chải đánh răng trẻ em FLASHPai",
+      "group": "cham-soc-be",
+      "price": 28314,
+      "sold": 19093,
+      "buyUrl": "https://shop.tiktok.com/view/product/1739006159765669702?region=VN&locale=vi",
+      "photos": [
+        "075",
+        "075-2",
+        "075-3",
+        "075-4",
+        "075-5",
+        "075-6",
+        "075-7",
+        "075-8",
+        "075-9"
+      ]
+    },
+    {
+      "id": 76,
+      "slug": "kem-huu-co-cho-be-conipa-hop-20-ong",
+      "name": "Kẽm hữu cơ cho bé Conipa, hộp 20 ống",
+      "group": "cham-soc-be",
+      "price": 88860,
+      "sold": 18977,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731834575616641781?region=VN&locale=vi",
+      "photos": [
+        "076",
+        "076-2",
+        "076-3",
+        "076-4"
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "ao-khoac-kaki-nhat-2-lop-cho-be",
+      "name": "Áo khoác kaki Nhật 2 lớp cho bé",
+      "group": "quan-ao-be",
+      "price": 130299,
+      "sold": 18469,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738623189051409671?region=VN&locale=vi",
+      "photos": [
+        "077",
+        "077-2",
+        "077-3",
+        "077-4",
+        "077-5",
+        "077-6",
+        "077-7",
+        "077-8"
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "ta-em-be-thoang-khi-sumikko-50-mieng",
+      "name": "Tã em bé thoáng khí SUMIKKO, 50 miếng",
+      "group": "ta-bim",
+      "price": 93350,
+      "sold": 16280,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735806015901238945?region=VN&locale=vi",
+      "photos": [
+        "078",
+        "078-2",
+        "078-3",
+        "078-4",
+        "078-5",
+        "078-6",
+        "078-7",
+        "078-8",
+        "078-9"
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "quan-tat-len-dinh-no-cho-be-gai",
+      "name": "Quần tất len đính nơ cho bé gái",
+      "group": "quan-ao-be",
+      "price": 35345,
+      "sold": 16138,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731095071398595024?region=VN&locale=vi",
+      "photos": [
+        "079",
+        "079-2",
+        "079-3",
+        "079-4",
+        "079-5",
+        "079-6",
+        "079-7"
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "ta-dan-ta-quan-besuper-52-mieng",
+      "name": "Tã dán, tã quần BESUPER 52 miếng",
+      "group": "ta-bim",
+      "price": 15453,
+      "sold": 15188,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737445540009182330?region=VN&locale=vi",
+      "photos": [
+        "080",
+        "080-2",
+        "080-3",
+        "080-4",
+        "080-5",
+        "080-6",
+        "080-7"
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "ta-dan-so-sinh-huggies-skin-perfect-thung-3-goi",
+      "name": "Tã dán sơ sinh Huggies Skin Perfect, thùng 3 gói",
+      "group": "ta-bim",
+      "price": 253547,
+      "sold": 14660,
+      "buyUrl": "https://shop.tiktok.com/view/product/1737390145092224951?region=VN&locale=vi",
+      "photos": [
+        "081",
+        "081-2",
+        "081-3",
+        "081-4",
+        "081-5",
+        "081-6",
+        "081-7"
+      ]
+    },
+    {
+      "id": 82,
+      "slug": "khan-uot-baby-maxica-combo-10-goi",
+      "name": "Khăn ướt Baby Maxica, combo 10 gói",
+      "group": "khan-uot",
+      "price": 65089,
+      "sold": 14289,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735531479290971551?region=VN&locale=vi",
+      "photos": [
+        "082",
+        "082-2",
+        "082-3",
+        "082-4"
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "khau-trang-5d-tre-em-tom-mask",
+      "name": "Khẩu trang 5D trẻ em Tom Mask",
+      "group": "khau-trang-be",
+      "price": 29292,
+      "sold": 13918,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730970785147227034?region=VN&locale=vi",
+      "photos": [
+        "083",
+        "083-2",
+        "083-3",
+        "083-4",
+        "083-5"
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "nuoc-tam-thao-duoc-sa-chanh-sachi-180ml",
+      "name": "Nước tắm thảo dược sả chanh Sachi 180ml",
+      "group": "cham-soc-be",
+      "price": 114119,
+      "sold": 13918,
+      "buyUrl": "https://shop.tiktok.com/view/product/1731957971039323999?region=VN&locale=vi",
+      "photos": [
+        "084",
+        "084-2",
+        "084-3",
+        "084-4",
+        "084-5",
+        "084-6",
+        "084-7"
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "khau-trang-cho-be-9a-seikai",
+      "name": "Khẩu trang cho bé 9A SEIKAI",
+      "group": "khau-trang-be",
+      "price": 55065,
+      "sold": 13343,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734179718175033242?region=VN&locale=vi",
+      "photos": [
+        "085",
+        "085-2",
+        "085-3",
+        "085-4",
+        "085-5",
+        "085-6",
+        "085-7"
+      ]
+    },
+    {
+      "id": 86,
+      "slug": "ta-bim-honey-premium-1-bich",
+      "name": "Tã bỉm Honey Premium, 1 bịch",
+      "group": "ta-bim",
+      "price": 319003,
+      "sold": 13251,
+      "buyUrl": "https://shop.tiktok.com/view/product/1730846298986154768?region=VN&locale=vi",
+      "photos": [
+        "086",
+        "086-2",
+        "086-3",
+        "086-4",
+        "086-5",
+        "086-6",
+        "086-7",
+        "086-8"
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "bong-tai-bac-925-hanada-da-cz",
+      "name": "Bông tai bạc 925 Hanada đá CZ",
+      "group": "bong-tai",
+      "price": 46451,
+      "sold": 12549,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729637587368708204?region=VN&locale=vi",
+      "photos": [
+        "087",
+        "087-2",
+        "087-3",
+        "087-4",
+        "087-5",
+        "087-6"
+      ]
+    },
+    {
+      "id": 88,
+      "slug": "tui-sap-xep-my-pham-nhieu-ngan",
+      "name": "Túi sắp xếp mỹ phẩm nhiều ngăn",
+      "group": "tui-my-pham",
+      "price": 70670,
+      "sold": 12507,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733660906179888727?region=VN&locale=vi",
+      "photos": [
+        "088",
+        "088-2",
+        "088-3",
+        "088-4",
+        "088-5",
+        "088-6",
+        "088-7",
+        "088-8",
+        "088-9"
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "tui-tote-vai-canvas-in-hoa-tiet-co-gai",
+      "name": "Túi tote vải canvas in họa tiết cô gái",
+      "group": "tui-tote",
+      "price": 40387,
+      "sold": 11815,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736497198278542988?region=VN&locale=vi",
+      "photos": [
+        "089",
+        "089-2",
+        "089-3",
+        "089-4",
+        "089-5",
+        "089-6",
+        "089-7",
+        "089-8",
+        "089-9"
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "vi-da-pu-nam-wilsanpolo-gs-v20",
+      "name": "Ví da PU nam WilsanPOLO GS.V20",
+      "group": "vi",
+      "price": 41406,
+      "sold": 10277,
+      "buyUrl": "https://shop.tiktok.com/view/product/1736515447390242101?region=VN&locale=vi",
+      "photos": [
+        "090",
+        "090-2",
+        "090-3",
+        "090-4",
+        "090-5",
+        "090-6",
+        "090-7"
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "balo-hoc-sinh-sinh-vien-dung-laptop",
+      "name": "Balo học sinh, sinh viên đựng laptop",
+      "group": "balo",
+      "price": 48561,
+      "sold": 10122,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733789392090072498?region=VN&locale=vi",
+      "photos": [
+        "091",
+        "091-2",
+        "091-3",
+        "091-4",
+        "091-5",
+        "091-6",
+        "091-7"
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "balo-day-rut-the-thao-ngan-kho-uot",
+      "name": "Balo dây rút thể thao ngăn khô ướt",
+      "group": "balo",
+      "price": 90825,
+      "sold": 10086,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734085410367571466?region=VN&locale=vi",
+      "photos": [
+        "092",
+        "092-2",
+        "092-3",
+        "092-4",
+        "092-5",
+        "092-6",
+        "092-7",
+        "092-8",
+        "092-9"
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "tui-theu-tram-khoa-x-o-22cm",
+      "name": "Túi thêu trám khóa X&O 22cm",
+      "group": "tui-xach",
+      "price": 141313,
+      "sold": 10055,
+      "buyUrl": "https://shop.tiktok.com/view/product/1734118294932522709?region=VN&locale=vi",
+      "photos": [
+        "093",
+        "093-2",
+        "093-3",
+        "093-4",
+        "093-5",
+        "093-6",
+        "093-7"
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "tui-du-lich-chong-nuoc-co-lon-65cm",
+      "name": "Túi du lịch chống nước cỡ lớn 65cm",
+      "group": "tui-du-lich",
+      "price": 167438,
+      "sold": 9856,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729529653971356279?region=VN&locale=vi",
+      "photos": [
+        "094",
+        "094-2",
+        "094-3",
+        "094-4",
+        "094-5",
+        "094-6",
+        "094-7",
+        "094-8",
+        "094-9"
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "tui-deo-cheo-nu-kieu-balo-khoa-doc",
+      "name": "Túi đeo chéo nữ kiểu balo khóa dọc",
+      "group": "tui-xach",
+      "price": 85841,
+      "sold": 9118,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729597414147918003?region=VN&locale=vi",
+      "photos": [
+        "095",
+        "095-2",
+        "095-3",
+        "095-4",
+        "095-5",
+        "095-6",
+        "095-7",
+        "095-8"
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "vi-dai-nu-cao-cap",
+      "name": "Ví dài nữ cao cấp",
+      "group": "vi",
+      "price": 58344,
+      "sold": 9107,
+      "buyUrl": "https://shop.tiktok.com/view/product/1735674371775170282?region=VN&locale=vi",
+      "photos": [
+        "096",
+        "096-2",
+        "096-3",
+        "096-4",
+        "096-5",
+        "096-6",
+        "096-7",
+        "096-8",
+        "096-9"
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "tui-deo-cheo-nu-o-tram-nap-gap-hapas-size-20",
+      "name": "Túi đeo chéo nữ ô trám nắp gập HAPAS size 20",
+      "group": "tui-xach",
+      "price": 655656,
+      "sold": 8882,
+      "buyUrl": "https://shop.tiktok.com/view/product/1729418786826324731?region=VN&locale=vi",
+      "photos": [
+        "097",
+        "097-2",
+        "097-3",
+        "097-4",
+        "097-5",
+        "097-6"
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "vi-da-pu-nam-gusan-gs-v18",
+      "name": "Ví da PU nam GUSAN GS.V18",
+      "group": "vi",
+      "price": 57568,
+      "sold": 8872,
+      "buyUrl": "https://shop.tiktok.com/view/product/1733444640501826749?region=VN&locale=vi",
+      "photos": [
+        "098",
+        "098-2",
+        "098-3",
+        "098-4",
+        "098-5",
+        "098-6",
+        "098-7",
+        "098-8",
+        "098-9"
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "ao-khoac-kaki-tran-bong-co-mu",
+      "name": "Áo khoác kaki trần bông có mũ",
+      "group": "ao-khoac",
+      "price": 186913,
+      "sold": 8499,
+      "buyUrl": "https://shop.tiktok.com/view/product/1739117187323299378?region=VN&locale=vi",
+      "photos": [
+        "099",
+        "099-2",
+        "099-3",
+        "099-4",
+        "099-5",
+        "099-6",
+        "099-7",
+        "099-8",
+        "099-9"
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "tui-xach-nu-da-lon-mem-khoa-xoay",
+      "name": "Túi xách nữ da lộn mềm khóa xoay",
+      "group": "tui-xach",
+      "price": 171566,
+      "sold": 8426,
+      "buyUrl": "https://shop.tiktok.com/view/product/1738834281975744121?region=VN&locale=vi",
+      "photos": [
+        "100",
+        "100-2",
+        "100-3",
+        "100-4",
+        "100-5",
+        "100-6"
+      ]
+    }
+  ]
+}
