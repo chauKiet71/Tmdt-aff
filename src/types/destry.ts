@@ -65,11 +65,6 @@ export interface Message {
   read?: boolean;
 }
 
-export interface DealProduct extends Product {
-  /** ISO date the countdown runs to. */
-  endsAt: string;
-}
-
 export interface NewsPhoto {
   /** See newsPhotoSrc(). */
   name: string;

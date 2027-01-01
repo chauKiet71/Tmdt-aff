@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
-import type { DealProduct } from "@/types/destry";
+import { useState, useSyncExternalStore } from "react";
+import type { Product } from "@/types/destry";
 import { categoryHref, photoSrc, productHref } from "./catalog";
 import { useCatalog } from "./CatalogProvider";
+import { dealClock } from "./deal-clock";
 import type { HomePicks } from "./home-picks";
 import { LoopCarousel } from "./LoopCarousel";
 import { BuyNow, Price, Sold } from "./ProductParts";
@@ -15,13 +16,8 @@ import { SiteLink } from "./SiteLink";
 
 const OPTIONS = { slidesPerView: 1, breakpoints: { 768: { slidesPerView: 2 } } };
 
-function Countdown({ endsAt }: { endsAt: string }) {
-  const [seconds, setSeconds] = useState(0);
-  useEffect(() => {
-    const end = new Date(endsAt).getTime();
-    const timer = setInterval(() => setSeconds(Math.max(0, Math.floor((end - Date.now()) / 1000))), 1000);
-    return () => clearInterval(timer);
-  }, [endsAt]);
+function Countdown() {
+  const seconds = useSyncExternalStore(dealClock.subscribe, dealClock.get, dealClock.getServer);
 
   const parts = [
     ["Ngày", Math.floor(seconds / 86400)],
@@ -41,7 +37,7 @@ function Countdown({ endsAt }: { endsAt: string }) {
   );
 }
 
-function DealCard({ deal }: { deal: DealProduct }) {
+function DealCard({ deal }: { deal: Product }) {
   const href = productHref(deal);
   const category = useCatalog().categoryOf(deal);
   return (
@@ -54,7 +50,7 @@ function DealCard({ deal }: { deal: DealProduct }) {
       </div>
       <div className="content">
         <p className="inner-desc">Nhanh tay! Chỉ còn:</p>
-        <Countdown endsAt={deal.endsAt} />
+        <Countdown />
         <h4 className="sub-title"><SiteLink href={categoryHref(category.id)}>{category.label}</SiteLink></h4>
         <h5 className="title"><SiteLink href={href}>{deal.name}</SiteLink></h5>
         <Sold product={deal} />
